@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import avatar, project_tabs, csrf %}
+{% block title %}New task · {{ project.name }}{% endblock %}
+{% block content %}
+{{ project_tabs(project, "board") }}
+{# The full "Add task" form (UC-12 alternative flows 1a and 1b). The board's filters and order (filters) travel
+   along, so Cancel and the board shown after creating the task keep them (FR-18, FR-27). #}
+<div class="page narrow">
+  <div class="page-head"><div><h1>New task</h1><p>Choose who works on it, its labels, priority, due date, estimate and description now. Everything can be changed later in the task panel.</p></div></div>
+  <form method="post" action="{{ url_for('tasks.new', project_id=project.id, **filters) }}" class="card">
+    {{ csrf() }}
+    <div class="card-body stack">
+      <div class="field"><label for="title">Title</label>
+        <input class="input" id="title" name="title" value="{{ form.title }}" maxlength="140" required autofocus placeholder="What needs to be done?"></div>
+      <div class="form-grid">
+        <div class="field"><label for="stage">Stage</label>
+          <select class="select" id="stage" name="stage_id">
+            {% for s in stages %}<option value="{{ s.id }}" {% if s.id|string == form.stage_id %}selected{% endif %}>{{ s.name }}{% if s.wip_limit %} ({{ s.active_tasks|length }}/{{ s.wip_limit }}){% endif %}</option>{% endfor %}
+          </select></div>
+        <div class="field"><label for="priority">Priority</label>
+          <select class="select" id="priority" name="priority">
+            {% for p in priorities %}<option value="{{ p }}" {% if p == form.priority %}selected{% endif %}>{{ p|capitalize }}</option>{% endfor %}
+          </select></div>
+        <div class="field"><label for="due_date">Due date <span class="faint">(optional)</span></label>
+          <input class="input" type="date" id="due_date" name="due_date" value="{{ form.due_date }}"></div>
+        <div class="field"><label for="estimate">Estimate <span class="faint">(optional)</span></label>
+          <select class="select" id="estimate" name="estimate">
+            <option value="">No estimate</option>
+            {% for points in estimates %}<option value="{{ points }}" {% if points|string == form.estimate %}selected{% endif %}>{{ points|points }}</option>{% endfor %}
+          </select></div>
+      </div>
+      <div class="field" role="group" aria-labelledby="assignees-label"><span class="label" id="assignees-label">Assignees</span>
+        <div class="chips">
+          {% for m in project.members %}
+          <label class="chip-toggle"><input type="checkbox" name="assignees" value="{{ m.id }}" {% if m.id|string in form.assignees %}checked{% endif %}>
+            <span>{{ avatar(m) }} {{ m.first_name }}</span></label>
+          {% endfor %}
+        </div>
+        <span class="hint">Each assignee other than you is notified.</span></div>
+      <div class="field" role="group" aria-labelledby="labels-label"><span class="label" id="labels-label">Labels</span>
+        <div class="chips">
+          {% for l in project.labels %}
+          <label class="chip-toggle"><input type="checkbox" name="labels" value="{{ l.id }}" {% if l.id|string in form.labels %}checked{% endif %}>
+            <span><i class="dot" style="background: {{ l.color }}"></i>{{ l.name }}</span></label>
+          {% else %}<span class="small faint">No labels — admins add them in Settings.</span>{% endfor %}
+        </div></div>
+      <div class="field"><label for="description">Description</label>
+        <textarea class="textarea" id="description" name="description" rows="5" maxlength="5000" placeholder="Add details, links or acceptance criteria…">{{ form.description }}</textarea></div>
+    </div>
+    <div class="card-foot"><span class="spacer"></span>
+      <a class="btn ghost" href="{{ url_for('projects.board', project_id=project.id, **filters) }}">Cancel</a>
+      <button class="btn primary" type="submit">Create task</button></div>
+  </form>
+</div>
+{% endblock %}

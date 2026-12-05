@@ -1,0 +1,237 @@
+{
+  "password": "LanesDemo2026",
+  "users": [
+    {"name": "Laila Haddad", "email": "laila@example.com"},
+    {"name": "Omar Farouk", "email": "omar@example.com"},
+    {"name": "Sara Nabil", "email": "sara@example.com"},
+    {"name": "Karim Adel", "email": "karim@example.com"}
+  ],
+  "projects": [
+    {
+      "name": "Website Relaunch",
+      "key": "WEB",
+      "color": "#3567c9",
+      "description": "The new marketing site: a fresh design, faster pages and rewritten content, live before the spring campaign.",
+      "owner": "laila@example.com",
+      "members": [
+        {"email": "omar@example.com", "role": "admin"},
+        {"email": "sara@example.com", "role": "member"},
+        {"email": "karim@example.com", "role": "viewer"}
+      ],
+      "stages": [
+        {"name": "Review", "wip_limit": 3}
+      ],
+      "labels": [
+        {"name": "Content", "color": "#2f8a5b"},
+        {"name": "SEO", "color": "#b07a10"}
+      ],
+      "tasks": [
+        {
+          "title": "Audit the current site's analytics",
+          "description": "Find the pages people actually use before we redesign anything: traffic, bounce rate and conversions for the last 12 months.",
+          "stage": "Done", "priority": "medium", "due_in_days": -12, "estimate": 3,
+          "labels": ["SEO"], "assignees": ["laila@example.com"], "created_by": "laila@example.com",
+          "checklist": [
+            {"title": "Export 12 months of traffic data", "done": true},
+            {"title": "List the top 20 landing pages", "done": true}
+          ],
+          "comments": [
+            {"author": "omar@example.com", "body": "Great baseline, @laila. The pricing page's bounce rate is the number to beat."}
+          ]
+        },
+        {
+          "title": "Choose the colour palette and type scale",
+          "description": "Two typefaces at most, and every text colour must pass WCAG AA contrast on its background.",
+          "stage": "Done", "priority": "high", "due_in_days": -8, "estimate": 5,
+          "labels": ["Design"], "assignees": ["sara@example.com"], "created_by": "omar@example.com",
+          "checklist": [
+            {"title": "Moodboard with three directions", "done": true},
+            {"title": "Contrast check for every text colour", "done": true},
+            {"title": "Sign-off from marketing", "done": true}
+          ],
+          "comments": [
+            {"author": "laila@example.com", "body": "@sara the contrast report made the decision easy. Approved!"}
+          ]
+        },
+        {
+          "title": "Write the copy for the new home page",
+          "description": "Hero, three benefit blocks and a call to action. Plain language, no jargon.",
+          "stage": "Review", "priority": "high", "due_in_days": 1, "estimate": 3,
+          "labels": ["Content"], "assignees": ["laila@example.com"], "created_by": "omar@example.com",
+          "comments": [
+            {"author": "omar@example.com", "body": "@laila the first draft is in the shared folder. Can you check the tone of the hero section?"},
+            {"author": "laila@example.com", "body": "Done, I shortened the subtitle. @sara can you check that it still fits the layout on a phone?"}
+          ]
+        },
+        {
+          "title": "Build the responsive navigation bar",
+          "stage": "Review", "priority": "medium", "due_in_days": 2, "estimate": 5,
+          "labels": ["Feature", "Design"], "assignees": ["sara@example.com"], "created_by": "sara@example.com",
+          "checklist": [
+            {"title": "Desktop layout", "done": true},
+            {"title": "Phone menu", "done": true},
+            {"title": "Keyboard focus order"}
+          ]
+        },
+        {
+          "title": "Redirect the old URLs to the new pages",
+          "description": "Every old URL that still gets traffic needs a permanent (301) redirect, or search engines will report broken links after the launch.",
+          "stage": "In Progress", "priority": "urgent", "due_in_days": -1, "estimate": 3,
+          "labels": ["SEO"], "assignees": ["omar@example.com"], "created_by": "laila@example.com",
+          "checklist": [
+            {"title": "Map the old URLs to the new ones", "done": true},
+            {"title": "Add the 301 rules"},
+            {"title": "Check the result with a crawler"}
+          ],
+          "comments": [
+            {"author": "laila@example.com", "body": "@omar this one blocks the launch, so it goes first."}
+          ]
+        },
+        {
+          "title": "Contact form fails on Safari",
+          "description": "Sending the contact form on Safari shows \"Something went wrong\". Other browsers work.",
+          "stage": "In Progress", "priority": "high", "due_in_days": 0, "estimate": 2,
+          "labels": ["Bug"], "assignees": ["sara@example.com"], "created_by": "omar@example.com",
+          "comments": [
+            {"author": "sara@example.com", "body": "Reproduced on Safari 17: the date field sends an empty string. A fix is on its way."}
+          ]
+        },
+        {
+          "title": "Compress and lazy-load the hero images",
+          "description": "Target: the home page loads in under 2 seconds on a 4G connection.",
+          "stage": "In Progress", "priority": "medium", "due_in_days": 4, "estimate": 2,
+          "labels": ["Feature"], "assignees": ["sara@example.com", "omar@example.com"], "created_by": "sara@example.com"
+        },
+        {
+          "title": "Draft the privacy and cookie policy pages",
+          "stage": "To Do", "priority": "medium", "due_in_days": 9, "estimate": 2,
+          "labels": ["Content"], "assignees": ["laila@example.com"], "created_by": "laila@example.com"
+        },
+        {
+          "title": "Add structured data to the blog articles",
+          "description": "Article markup (schema.org), so that search results can show each article's date and author.",
+          "stage": "To Do", "priority": "low", "due_in_days": 14, "estimate": 3,
+          "labels": ["SEO"], "created_by": "omar@example.com"
+        },
+        {
+          "title": "Accessibility review with a screen reader",
+          "stage": "To Do", "priority": "high", "due_in_days": 6, "estimate": 5,
+          "labels": ["Design"], "assignees": ["sara@example.com"], "created_by": "laila@example.com",
+          "checklist": [
+            {"title": "Headings and landmarks"},
+            {"title": "Form labels and error messages"},
+            {"title": "Visible focus on every control"}
+          ],
+          "comments": [
+            {"author": "omar@example.com", "body": "@karim would you like to join the review session? A fresh pair of eyes helps."}
+          ]
+        },
+        {
+          "title": "Set up uptime monitoring for launch day",
+          "stage": "To Do", "priority": "medium", "created_by": "omar@example.com"
+        },
+        {
+          "title": "Retire the 2025 campaign landing page",
+          "description": "The campaign has ended; its page now redirects to the blog.",
+          "stage": "Done", "priority": "low", "due_in_days": -30, "estimate": 1,
+          "labels": ["Content"], "assignees": ["laila@example.com"], "created_by": "laila@example.com",
+          "archived": true
+        }
+      ]
+    },
+    {
+      "name": "Mobile App MVP",
+      "key": "MOB",
+      "color": "#9b4a8e",
+      "description": "The first version of the Lanes companion app for iOS and Android: sign in, see your tasks, get notified.",
+      "owner": "omar@example.com",
+      "members": [
+        {"email": "sara@example.com", "role": "admin"},
+        {"email": "laila@example.com", "role": "member"},
+        {"email": "karim@example.com", "role": "member"}
+      ],
+      "stages": [
+        {"name": "QA", "wip_limit": 2}
+      ],
+      "labels": [
+        {"name": "iOS", "color": "#5b6870"},
+        {"name": "Android", "color": "#0f7a80"},
+        {"name": "Backend", "color": "#9b4a8e"}
+      ],
+      "tasks": [
+        {
+          "title": "Sign-in screen with e-mail and password",
+          "stage": "Done", "priority": "high", "due_in_days": -5, "estimate": 5,
+          "labels": ["Feature", "iOS", "Android"], "assignees": ["karim@example.com"], "created_by": "omar@example.com",
+          "checklist": [
+            {"title": "Layout for phones and tablets", "done": true},
+            {"title": "Validation messages", "done": true},
+            {"title": "Stay signed in", "done": true}
+          ],
+          "comments": [
+            {"author": "sara@example.com", "body": "Shipped in build 0.3. Nice work, @karim!"}
+          ]
+        },
+        {
+          "title": "API endpoint for a user's task list",
+          "description": "Paginated, newest first, with the fields that the task card shows.",
+          "stage": "Done", "priority": "high", "due_in_days": -3, "estimate": 8,
+          "labels": ["Backend"], "assignees": ["sara@example.com"], "created_by": "sara@example.com"
+        },
+        {
+          "title": "Offline mode for reading tasks",
+          "description": "People open the app on the train: the last synced tasks must stay readable without a connection.",
+          "stage": "In Progress", "priority": "high", "due_in_days": 5, "estimate": 13,
+          "labels": ["Feature", "Backend"], "assignees": ["sara@example.com", "karim@example.com"], "created_by": "omar@example.com",
+          "checklist": [
+            {"title": "Cache the last sync", "done": true},
+            {"title": "Show an offline banner"},
+            {"title": "Send queued changes when back online"}
+          ],
+          "comments": [
+            {"author": "karim@example.com", "body": "@sara should the cache expire after a day, or keep everything until the next sync?"},
+            {"author": "sara@example.com", "body": "Keep everything until the next sync, @karim. Storage is cheap and people travel."}
+          ]
+        },
+        {
+          "title": "Push notifications for new assignments",
+          "stage": "In Progress", "priority": "medium", "due_in_days": 8, "estimate": 8,
+          "labels": ["Feature", "Backend"], "assignees": ["omar@example.com"], "created_by": "omar@example.com"
+        },
+        {
+          "title": "App closes when the phone is rotated on the task screen",
+          "description": "Android 14 only: open a task, rotate the phone, and the app closes.",
+          "stage": "QA", "priority": "urgent", "due_in_days": -2, "estimate": 3,
+          "labels": ["Bug", "Android"], "assignees": ["karim@example.com"], "created_by": "laila@example.com",
+          "comments": [
+            {"author": "laila@example.com", "body": "@karim the steps to reproduce it are in the description. Two beta testers ran into it."}
+          ]
+        },
+        {
+          "title": "Dark mode colours",
+          "stage": "QA", "priority": "low", "due_in_days": 3, "estimate": 2,
+          "labels": ["Design", "iOS", "Android"], "assignees": ["laila@example.com"], "created_by": "laila@example.com"
+        },
+        {
+          "title": "App store screenshots and listing text",
+          "stage": "To Do", "priority": "medium", "due_in_days": 20, "estimate": 3,
+          "labels": ["Design"], "assignees": ["laila@example.com"], "created_by": "omar@example.com"
+        },
+        {
+          "title": "Choose a crash reporting service",
+          "stage": "To Do", "priority": "medium", "estimate": 1,
+          "labels": ["Backend"], "created_by": "sara@example.com",
+          "checklist": [
+            {"title": "Compare the pricing"},
+            {"title": "Check where the reports are stored"}
+          ]
+        },
+        {
+          "title": "Beta test plan with ten users",
+          "stage": "To Do", "priority": "low", "due_in_days": 12, "estimate": 2,
+          "assignees": ["omar@example.com"], "created_by": "omar@example.com"
+        }
+      ]
+    }
+  ]
+}

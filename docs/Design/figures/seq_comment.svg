@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 486" width="1100" height="486">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="598.0" y="296" width="492.0" height="78" rx="0" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="5,3"/>
+<polygon points="598.0,296.0 718.0,296.0 718.0,308.0 710.0,316.0 598.0,316.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="604.0" y="309.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#111111">loop [recipients ≠ author]</text>
+<rect x="2.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="60.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">Browser</text>
+<line x1="60.0" y1="54.0" x2="60.0" y2="470.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="198.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="256.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">task_controller</text>
+<line x1="256.0" y1="54.0" x2="256.0" y2="470.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="394.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="452.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">task_service</text>
+<line x1="452.0" y1="54.0" x2="452.0" y2="470.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="590.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="648.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">EventBus</text>
+<line x1="648.0" y1="54.0" x2="648.0" y2="470.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="786.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="844.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">ActivityLogger</text>
+<line x1="844.0" y1="54.0" x2="844.0" y2="470.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="982.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="1040.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">Notifier</text>
+<line x1="1040.0" y1="54.0" x2="1040.0" y2="470.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="60.0" y1="114.0" x2="256.0" y2="114.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="158.0" y="109.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">POST /tasks/7/comments</text>
+<line x1="256.0" y1="148.0" x2="452.0" y2="148.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="354.0" y="143.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">add_comment(user, task, body)</text>
+<polyline points="452.0,174.0 488.0,174.0 488.0,190.0 454.0,190.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="494.0" y="185.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">validate length, mentioned_members(project, body)</text>
+<line x1="452.0" y1="216.0" x2="648.0" y2="216.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="550.0" y="211.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">publish(comment.created)</text>
+<line x1="648.0" y1="250.0" x2="844.0" y2="250.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="746.0" y="245.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">record_activity(event)</text>
+<line x1="648.0" y1="284.0" x2="1040.0" y2="284.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="844.0" y="279.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">notify_comment(event)</text>
+<polyline points="1040.0,316.0 1076.0,316.0 1076.0,332.0 1042.0,332.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="1082.0" y="327.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Notification(kind=mentioned) for each mention</text>
+<polyline points="1040.0,350.0 1076.0,350.0 1076.0,366.0 1042.0,366.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="1082.0" y="361.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Notification(kind=commented) for other assignees</text>
+<line x1="452.0" y1="402.0" x2="256.0" y2="402.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="354.0" y="397.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">comment (COMMIT)</text>
+<line x1="256.0" y1="436.0" x2="60.0" y2="436.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="158.0" y="431.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">302 → board?task=7</text>
+</svg>

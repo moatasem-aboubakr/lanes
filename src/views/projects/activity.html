@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}Activity · {{ project.name }}{% endblock %}
+{% block content %}
+{{ project_tabs(project, "activity") }}
+<div class="page narrow">
+  <form class="row wrap" method="get" style="margin-bottom: 16px">
+    <select class="select sm" name="type" aria-label="Activity type" data-autosubmit style="width: auto">
+      <option value="">All activity</option>
+      {% for value, label in [("task", "Tasks"), ("comment", "Comments"), ("stage", "Stages"), ("member", "Members"), ("label", "Labels"), ("project", "Project")] %}
+      <option value="{{ value }}" {% if category == value %}selected{% endif %}>{{ label }}</option>{% endfor %}
+    </select>
+    <select class="select sm" name="actor" aria-label="Person" data-autosubmit style="width: auto">
+      <option value="">Everyone</option>
+      {% for m in people.current %}<option value="{{ m.id }}" {% if actor == m.id %}selected{% endif %}>{{ m.name }}</option>{% endfor %}
+      {% if people.former %}<optgroup label="Former members">
+        {% for m in people.former %}<option value="{{ m.id }}" {% if actor == m.id %}selected{% endif %}>{{ m.name }}</option>{% endfor %}
+      </optgroup>{% endif %}
+    </select>
+    {# A choice made with the mouse or by touch applies at once (app.js); the keyboard and browsers without
+       JavaScript use Apply. #}
+    <button class="btn sm" type="submit">Apply</button>
+    <span class="spacer"></span><span class="small faint">{{ page.total }} event{{ "" if page.total == 1 else "s" }}</span>
+  </form>
+  <div class="card">
+    <ul class="timeline">
+      {% for a in page.items %}
+      <li>
+        {{ avatar(a.actor) }}
+        <div class="what"><b style="font-weight: 500">{{ a.actor.name }}</b> {{ a.summary }}
+          <div class="small faint">{{ a.category|capitalize }} · {{ a.created_at.strftime("%b %d, %Y %H:%M") }} UTC</div></div>
+        <span class="when">{{ a.created_at|timeago }}</span>
+      </li>
+      {% else %}<li style="display: block" class="empty">No activity matches.</li>{% endfor %}
+    </ul>
+  </div>
+  {% if page.pages > 1 %}
+  <div class="row" style="justify-content: center; margin-top: 16px">
+    {% if page.has_prev %}<a class="btn sm" href="{{ url_for('projects.activity', project_id=project.id, page=page.prev_num, **filters) }}">{{ icon("left", "sm") }} Newer</a>{% endif %}
+    <span class="small muted">Page {{ page.page }} of {{ page.pages }}</span>
+    {% if page.has_next %}<a class="btn sm" href="{{ url_for('projects.activity', project_id=project.id, page=page.next_num, **filters) }}">Older {{ icon("right", "sm") }}</a>{% endif %}
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

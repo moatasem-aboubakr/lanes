@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}Administration{% endblock %}
+{% block content %}
+<div class="page">
+  <div class="page-head"><div><h1>Administration</h1><p>Manage accounts across the whole Lanes installation.</p></div></div>
+  <div class="stat-grid">
+    <div class="stat"><div class="k">Users</div><div class="v">{{ stats.users }}</div></div>
+    <div class="stat"><div class="k">Active users</div><div class="v">{{ stats.active_users }}</div></div>
+    <div class="stat"><div class="k">Projects</div><div class="v">{{ stats.projects }}</div></div>
+    <div class="stat"><div class="k">Tasks</div><div class="v">{{ stats.tasks }}</div></div>
+  </div>
+  <div class="card">
+    <form class="card-head" method="get">
+      <div class="search-input" style="flex: 1">{{ icon("search", "sm") }}<input class="input sm" name="q" value="{{ q }}" placeholder="Search by name or email" aria-label="Search users"></div>
+      <button class="btn sm" type="submit">Search</button>
+    </form>
+    <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>User</th><th>Projects</th><th>Joined</th><th>Last sign-in</th><th>Status</th><th><span class="sr-only">Actions</span></th></tr></thead>
+        <tbody>
+          {% for row in rows %}{% set u = row.user %}
+          <tr>
+            <td><div class="row">{{ avatar(u) }}<div><div style="font-weight: 500">{{ u.name }}{% if u.is_admin %} <span class="tag accent">Admin</span>{% endif %}</div><div class="small muted">{{ u.email }}</div></div></div></td>
+            <td>{{ row.projects }}</td>
+            <td class="small muted">{{ u.created_at|shortdate }}</td>
+            <td class="small muted">{{ u.last_login_at|timeago if u.last_login_at else "Never" }}</td>
+            <td>{% if u.is_active_account %}<span class="tag ok">Active</span>{% else %}<span class="tag danger">Deactivated</span>{% endif %}</td>
+            <td style="text-align: right; white-space: nowrap">
+              {% if u.id != current_user.id %}
+              <form method="post" action="{{ url_for('admin.set_admin', user_id=u.id) }}" class="inline-form">{{ csrf() }}
+                <input type="hidden" name="admin" value="{{ '0' if u.is_admin else '1' }}">
+                <button class="btn ghost sm" type="submit">{{ "Revoke admin" if u.is_admin else "Make admin" }}</button></form>
+              <form method="post" action="{{ url_for('admin.set_active', user_id=u.id) }}" class="inline-form" {% if u.is_active_account %}data-confirm="Deactivate {{ u.name }}? They will not be able to sign in."{% endif %}>{{ csrf() }}
+                <input type="hidden" name="active" value="{{ '0' if u.is_active_account else '1' }}">
+                <button class="btn sm {% if u.is_active_account %}danger{% endif %}" type="submit">{{ "Deactivate" if u.is_active_account else "Reactivate" }}</button></form>
+              {% else %}<span class="small faint">You</span>{% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}

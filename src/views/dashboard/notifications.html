@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}Notifications{% endblock %}
+{% block content %}
+<div class="page narrow">
+  <div class="page-head">
+    <div><h1>Notifications</h1><p>Projects you were added to, assignments, mentions, comments and due-date reminders.</p></div>
+    <div class="row">
+      <a class="btn sm {% if not unread_only %}primary{% endif %}" href="{{ url_for('dashboard.notifications') }}">All</a>
+      <a class="btn sm {% if unread_only %}primary{% endif %}" href="{{ url_for('dashboard.notifications', unread='1') }}">Unread</a>
+      {% if unread_notifications %}
+      <form method="post" action="{{ url_for('dashboard.mark_notifications_read') }}" class="inline-form">{{ csrf() }}
+        <button class="btn sm ghost" type="submit">{{ icon("check", "sm") }} Mark all read</button></form>
+      {% endif %}
+    </div>
+  </div>
+  {# A due-date reminder is created when its task is due soon and may be read once it is overdue: its label names
+     neither state (the kind "due_soon" stays what the database's one-reminder-per-task index counts). #}
+  {% set kinds = {"due_soon": "Due date reminder"} %}
+  <div class="card">
+    <ul class="timeline">
+      {% for n in items %}
+      <li {% if not n.is_read %}class="unread"{% endif %}>
+        {% if n.actor %}{{ avatar(n.actor) }}{% else %}<span class="tline-icon">{{ icon("clock", "sm") }}</span>{% endif %}
+        <div class="what">
+          {% if not n.is_read %}<span class="sr-only">Unread: </span>{% endif %}
+          {% if n.task %}<a href="{{ url_for('projects.board', project_id=n.project_id, task=n.task_id) }}">{{ n.message }}</a>
+          {%- elif n.project %}<a href="{{ url_for('projects.board', project_id=n.project_id) }}">{{ n.message }}</a>
+          {%- else %}{{ n.message }}{% endif %}
+          <div class="small faint">{{ kinds.get(n.kind) or n.kind|capitalize }}{% if n.project %} · {{ n.project.name }}{% endif %} · {{ n.created_at|timeago }}</div>
+        </div>
+        {% if not n.is_read %}
+        <form method="post" action="{{ url_for('dashboard.mark_notifications_read') }}" class="inline-form">{{ csrf() }}
+          <input type="hidden" name="id" value="{{ n.id }}">
+          <button class="btn sm ghost" type="submit" title="Mark as read">{{ icon("check", "sm") }}<span class="sr-only">Mark as read</span></button>
+        </form>
+        {% else %}<span></span>{% endif %}
+      </li>
+      {% else %}
+      <li style="display: block" class="empty"><h2>Inbox zero</h2><p>You will see assignments and mentions here.</p></li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+{% endblock %}

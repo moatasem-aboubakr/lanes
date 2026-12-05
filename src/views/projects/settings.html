@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}Settings · {{ project.name }}{% endblock %}
+{% block content %}
+{# A refused save shows this page again: ``refused`` names the form, which keeps what was typed (``typed``) and has
+   the focus, and the form's action names its section, so the page opens there. #}
+{% macro kept(form, name, value) %}{{ typed[name] if refused == form and name in typed else value }}{% endmacro %}
+{% macro focus(form) %}{% if refused == form %}autofocus{% endif %}{% endmacro %}
+{{ project_tabs(project, "settings") }}
+{# Every control follows the server's rules (FR-06): can.* is True only when the action is accepted now, so an
+   archived project shows no editing controls (FR-04), and manageable lists the members whose role the user may
+   change or whom they may remove. #}
+{% set edit_general = can.project_edit %}
+<div class="page">
+  <div class="settings-layout">
+    <nav class="settings-nav" aria-label="Settings sections">
+      <a href="#general">General</a><a href="#members">Members</a><a href="#stages">Stages</a><a href="#labels">Labels</a>
+      {% if can.project_archive %}<a href="#danger">Danger zone</a>{% endif %}
+    </nav>
+    <div class="stack" style="gap: 28px">
+      {% if project.is_archived and not can.project_archive %}
+      <p class="card card-pad muted">This project is archived, so it is read-only. Only an admin or the owner can restore it.</p>
+      {% endif %}
+
+      <section id="general" class="settings-section card">
+        <div class="card-head"><h2>General</h2></div>
+        <form method="post" action="{{ url_for('projects.update_general', project_id=project.id, _anchor='general') }}">{{ csrf() }}
+          <div class="card-body stack">
+            <div class="form-grid">
+              <div class="field"><label for="name">Name</label><input class="input" id="name" name="name" value="{{ kept('general', 'name', project.name) }}" maxlength="80" required {% if not edit_general %}disabled{% endif %} {{ focus('general') }}></div>
+              <div class="field"><label for="key">Key</label><input class="input" id="key" name="key" value="{{ kept('general', 'key', project.key) }}" maxlength="6" required {% if not edit_general %}disabled{% endif %}></div>
+            </div>
+            <div class="field"><label for="description">Description</label><textarea class="textarea" id="description" name="description" rows="3" maxlength="2000" {% if not edit_general %}disabled{% endif %}>{{ kept('general', 'description', project.description or '') }}</textarea></div>
+            <div class="field"><span class="label">Color</span>
+              <div class="swatches">{% for c in colors %}<label class="swatch"><input type="radio" name="color" value="{{ c }}" {% if c == kept('general', 'color', project.color) %}checked{% endif %} {% if not edit_general %}disabled{% endif %} aria-label="Color {{ c }}"><span style="background: {{ c }}"></span></label>{% endfor %}</div></div>
+          </div>
+          {% if edit_general %}<div class="card-foot"><span class="small muted">Changes are recorded in the activity log.</span><span class="spacer"></span><button class="btn primary sm" type="submit">Save</button></div>{% endif %}
+        </form>
+      </section>
+
+      <section id="members" class="settings-section card">
+        <div class="card-head"><h2>Members</h2><span class="faint">{{ project.memberships|length }}</span></div>
+        <ul class="list">
+          {% for m in project.memberships|sort(attribute="joined_at") %}
+          {% set role_form = "role-%d" % m.user_id %}
+          <li>
+            {{ avatar(m.user, "md") }}
+            <div style="min-width: 0"><div style="font-weight: 500">{{ m.user.name }}{% if m.user_id == current_user.id %} <span class="faint">(you)</span>{% endif %}</div><div class="small muted">{{ m.user.email }}</div></div>
+            <span class="spacer"></span>
+            {% if m.role == "owner" %}<span class="tag">Owner</span>
+            {% elif m.user_id in manageable %}
+              {# An explicit Save: browsing the options with the arrow keys must not change anyone's role. #}
+              <form method="post" action="{{ url_for('projects.change_role', project_id=project.id, user_id=m.user_id, _anchor='members') }}" class="inline-form role-form">{{ csrf() }}
+                <select class="select sm" name="role" aria-label="Role for {{ m.user.name }}" {{ focus(role_form) }}>
+                  {% for r in roles %}<option value="{{ r }}" {% if r == kept(role_form, 'role', m.role) %}selected{% endif %}>{{ r|capitalize }}</option>{% endfor %}
+                </select>
+                <button class="btn sm" type="submit" aria-label="Save the role of {{ m.user.name }}">Save</button></form>
+              <form method="post" action="{{ url_for('projects.remove_member', project_id=project.id, user_id=m.user_id, _anchor='members') }}" class="inline-form" data-confirm="Remove {{ m.user.name }} from this project? They will be unassigned from its tasks.">{{ csrf() }}
+                <button class="btn ghost sm" type="submit" aria-label="Remove {{ m.user.name }}">{{ icon("x", "sm") }}</button></form>
+            {% else %}<span class="tag">{{ m.role|capitalize }}</span>{% endif %}
+            {% if m.user_id == current_user.id and m.role != "owner" %}
+              <form method="post" action="{{ url_for('projects.remove_member', project_id=project.id, user_id=m.user_id, _anchor='members') }}" class="inline-form" data-confirm="Leave {{ project.name }}?">{{ csrf() }}
+                <button class="btn sm" type="submit">Leave</button></form>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+        {% if can.member_manage %}
+        <form method="post" action="{{ url_for('projects.add_member', project_id=project.id, _anchor='members') }}" class="card-foot row wrap">{{ csrf() }}
+          <input class="input sm" name="email" type="email" value="{{ kept('add-member', 'email', '') }}" placeholder="teammate@university.edu" required aria-label="Email" style="flex: 1 1 220px; width: auto" {{ focus('add-member') }}>
+          <select class="select sm" name="role" aria-label="Role" style="width: auto">{% for r in roles %}<option value="{{ r }}" {% if r == kept('add-member', 'role', 'member') %}selected{% endif %}>{{ r|capitalize }}</option>{% endfor %}</select>
+          <button class="btn primary sm" type="submit">{{ icon("plus", "sm") }} Add member</button>
+        </form>
+        {% endif %}
+        <div class="card-body small muted" style="border-top: 1px solid var(--line)">
+          <b>Viewer</b> can see everything. <b>Member</b> can create, edit, move and comment on tasks. <b>Admin</b> also manages stages, labels, members and settings. <b>Owner</b> can delete the project.
+        </div>
+      </section>
+
+      <section id="stages" class="settings-section card">
+        <div class="card-head"><h2>Stages</h2><span class="small muted">Columns on the board, left to right. One stage counts as "done".</span></div>
+        <ul class="list">
+          {% for s in stages %}
+          <li>
+            {% if can.stage_manage %}
+            {% set stage_form, delete_form = "stage-%d" % s.id, "delete-stage-%d" % s.id %}
+            <div class="row" style="gap: 2px">
+              <form method="post" action="{{ url_for('projects.move_stage', project_id=project.id, stage_id=s.id, _anchor='stages') }}" class="inline-form">{{ csrf() }}<input type="hidden" name="direction" value="-1">
+                <button class="btn ghost sm" type="submit" {% if loop.first %}disabled{% endif %} aria-label="Move {{ s.name }} left">{{ icon("left", "sm") }}</button></form>
+              <form method="post" action="{{ url_for('projects.move_stage', project_id=project.id, stage_id=s.id, _anchor='stages') }}" class="inline-form">{{ csrf() }}<input type="hidden" name="direction" value="1">
+                <button class="btn ghost sm" type="submit" {% if loop.last %}disabled{% endif %} aria-label="Move {{ s.name }} right">{{ icon("right", "sm") }}</button></form>
+            </div>
+            <form method="post" action="{{ url_for('projects.update_stage', project_id=project.id, stage_id=s.id, _anchor='stages') }}" class="row wrap" style="flex: 1">{{ csrf() }}
+              <input class="input sm" name="name" value="{{ kept(stage_form, 'name', s.name) }}" maxlength="40" required aria-label="Stage name" style="flex: 1 1 140px; width: auto" {{ focus(stage_form) }}>
+              <input class="input sm" name="wip_limit" type="number" min="1" max="99" value="{{ kept(stage_form, 'wip_limit', s.wip_limit or '') }}" placeholder="WIP" aria-label="WIP limit" style="width: 76px">
+              {% set done = typed.get('is_done') == '1' if refused == stage_form else s.is_done %}
+              <label class="check small"><input type="checkbox" name="is_done" value="1" {% if done %}checked{% endif %}> Done stage</label>
+              <button class="btn sm" type="submit">Save</button>
+            </form>
+            <form method="post" action="{{ url_for('projects.delete_stage', project_id=project.id, stage_id=s.id, _anchor='stages') }}" class="row" data-confirm="Delete stage {{ s.name }}?">{{ csrf() }}
+              {% if s.tasks %}
+              <select class="select sm" name="move_to" aria-label="Move tasks to" style="width: auto" {{ focus(delete_form) }}>
+                {% for o in stages if o.id != s.id %}<option value="{{ o.id }}" {% if o.id|string == kept(delete_form, 'move_to', '') %}selected{% endif %}>Move {{ s.tasks|length }} → {{ o.name }}</option>{% endfor %}
+              </select>
+              {% endif %}
+              <button class="btn ghost sm" type="submit" {% if stages|length == 1 %}disabled{% endif %} aria-label="Delete {{ s.name }}">{{ icon("trash", "sm") }}</button>
+            </form>
+            {% else %}
+            {% set active = s.active_tasks|length %}
+            <span style="font-weight: 500">{{ s.name }}</span>{% if s.is_done %}<span class="tag ok">Done</span>{% endif %}
+            <span class="spacer"></span><span class="small muted">{{ active }} task{{ "" if active == 1 else "s" }}{% if s.wip_limit %} · WIP {{ s.wip_limit }}{% endif %}</span>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+        {% if can.stage_manage %}
+        <form method="post" action="{{ url_for('projects.add_stage', project_id=project.id, _anchor='stages') }}" class="card-foot row wrap">{{ csrf() }}
+          <input class="input sm" name="name" value="{{ kept('add-stage', 'name', '') }}" placeholder="New stage, e.g. Review" maxlength="40" required aria-label="New stage name" style="flex: 1 1 200px; width: auto" {{ focus('add-stage') }}>
+          <input class="input sm" name="wip_limit" type="number" min="1" max="99" value="{{ kept('add-stage', 'wip_limit', '') }}" placeholder="WIP" aria-label="WIP limit" style="width: 76px">
+          <button class="btn primary sm" type="submit">{{ icon("plus", "sm") }} Add stage</button>
+        </form>
+        {% endif %}
+      </section>
+
+      <section id="labels" class="settings-section card">
+        <div class="card-head"><h2>Labels</h2></div>
+        <ul class="list">
+          {% for l in project.labels %}
+          <li>{{ label_pill(l) }}<span class="spacer"></span>
+            {% if can.label_manage %}
+            <form method="post" action="{{ url_for('projects.delete_label', project_id=project.id, label_id=l.id, _anchor='labels') }}" class="inline-form" data-confirm="Delete label {{ l.name }}? It will be removed from all tasks.">{{ csrf() }}
+              <button class="btn ghost sm" type="submit" aria-label="Delete {{ l.name }}">{{ icon("trash", "sm") }}</button></form>
+            {% endif %}
+          </li>
+          {% else %}<li class="muted">No labels yet.</li>{% endfor %}
+        </ul>
+        {% if can.label_manage %}
+        <form method="post" action="{{ url_for('projects.add_label', project_id=project.id, _anchor='labels') }}" class="card-foot row wrap">{{ csrf() }}
+          <input class="input sm" name="name" value="{{ kept('add-label', 'name', '') }}" placeholder="Label name" maxlength="24" required aria-label="Label name" style="flex: 1 1 160px; width: auto" {{ focus('add-label') }}>
+          <div class="swatches">{% for c in label_colors %}<label class="swatch"><input type="radio" name="color" value="{{ c }}" {% if c == kept('add-label', 'color', label_colors[0]) %}checked{% endif %} aria-label="Color {{ c }}"><span style="background: {{ c }}; width: 18px; height: 18px"></span></label>{% endfor %}</div>
+          <button class="btn primary sm" type="submit">{{ icon("plus", "sm") }} Add label</button>
+        </form>
+        {% endif %}
+      </section>
+
+      {% if can.project_archive %}
+      <section id="danger" class="settings-section card danger-zone">
+        <div class="card-head"><h2>Danger zone</h2></div>
+        <div class="card-body stack">
+          <div class="row wrap">
+            <div style="flex: 1 1 260px"><b style="font-weight: 500">{{ "Restore project" if project.is_archived else "Archive project" }}</b>
+              <p class="small muted">{{ "Make the board editable again." if project.is_archived else "Hide it from Home and make the board read-only. You can restore it any time." }}</p></div>
+            <form method="post" action="{{ url_for('projects.archive', project_id=project.id, _anchor='danger') }}" class="inline-form">{{ csrf() }}
+              <input type="hidden" name="archived" value="{{ '0' if project.is_archived else '1' }}">
+              <button class="btn sm" type="submit">{{ icon("archive", "sm") }} {{ "Restore" if project.is_archived else "Archive" }}</button></form>
+          </div>
+          {% if can.project_delete %}
+          <hr style="margin: 4px 0">
+          <form method="post" action="{{ url_for('projects.delete', project_id=project.id, _anchor='danger') }}" class="stack-sm" data-confirm="Permanently delete {{ project.name }} and all of its tasks?">{{ csrf() }}
+            <b style="font-weight: 500">Delete project</b>
+            <p class="small muted">Deletes every task, comment and log entry. Type <code>{{ project.name }}</code> to confirm.</p>
+            <div class="row wrap"><input class="input sm" name="confirm" value="{{ kept('delete-project', 'confirm', '') }}" placeholder="{{ project.name }}" aria-label="Confirm project name" style="flex: 1 1 200px; width: auto" required {{ focus('delete-project') }}>
+              <button class="btn danger sm" type="submit">{{ icon("trash", "sm") }} Delete project</button></div>
+          </form>
+          {% endif %}
+        </div>
+      </section>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

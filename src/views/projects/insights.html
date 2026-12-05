@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}Insights · {{ project.name }}{% endblock %}
+{% block content %}
+{{ project_tabs(project, "insights") }}
+<div class="page">
+  <div class="page-head">
+    <div><h2>Progress at a glance</h2><p>Open work, bottlenecks and who is carrying what.</p></div>
+    <a class="btn sm" href="{{ url_for('projects.export', project_id=project.id) }}">{{ icon("download", "sm") }} Export CSV</a>
+  </div>
+
+  <div class="stat-grid">
+    <div class="stat"><div class="k">Total tasks</div><div class="v">{{ stats.total }}</div></div>
+    <div class="stat"><div class="k">Completed</div><div class="v">{{ stats.done }}</div></div>
+    <div class="stat"><div class="k">Overdue</div><div class="v" {% if stats.overdue %}style="color: var(--danger)"{% endif %}>{{ stats.overdue }}</div></div>
+    <div class="stat"><div class="k">Unassigned open</div><div class="v">{{ stats.unassigned }}</div></div>
+  </div>
+  {# Story points (FR-23): "completed" are those of the tasks in the done stage. #}
+  <div class="stat-grid points">
+    <div class="stat"><div class="k">Total story points</div><div class="v">{{ stats.points.total }}</div></div>
+    <div class="stat"><div class="k">Completed points</div><div class="v">{{ stats.points.done }}</div></div>
+    <div class="stat"><div class="k">Remaining points</div><div class="v">{{ stats.points.remaining }}</div></div>
+  </div>
+
+  <div class="grid-2" style="margin-bottom: 24px">
+    <section class="card">
+      <div class="card-head"><h3>Tasks per stage</h3></div>
+      <div class="card-body bars">
+        {% set max_stage = (stats.by_stage|map(attribute="count")|max) if stats.by_stage else 0 %}
+        {% for s in stats.by_stage %}
+        <div class="bar-row"><span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ s.name }}</span>
+          <div class="bar-track"><i class="{% if s.done %}done{% elif s.wip and s.count > s.wip %}over{% endif %}" style="width: {{ (s.count * 100 / max_stage) if max_stage else 0 }}%"></i></div>
+          <span class="muted" style="text-align: right">{{ s.count }}{% if s.wip %}<span class="faint">/{{ s.wip }}</span>{% endif %}</span></div>
+        {% endfor %}
+      </div>
+    </section>
+    <section class="card">
+      <div class="card-head"><h3>Completion</h3></div>
+      <div class="card-body row" style="gap: 20px">
+        <div class="ring" style="--p: {{ stats.completion }}"><span>{{ stats.completion }}%</span></div>
+        <div class="stack-sm small">
+          <div><b style="font-weight: 500">{{ stats.done }}</b> <span class="muted">done</span></div>
+          <div><b style="font-weight: 500">{{ stats.open }}</b> <span class="muted">open</span></div>
+          <div><b style="font-weight: 500">{{ stats.overdue }}</b> <span class="muted">overdue</span></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="grid-2" style="margin-bottom: 24px">
+    <section class="card">
+      <div class="card-head"><h3>Completed per week</h3><span class="small faint">last 6 weeks</span></div>
+      <div class="card-body">
+        {% set max_w = stats.throughput|map(attribute="count")|max %}
+        <div class="columns-chart">
+          {% for w in stats.throughput %}
+          <div class="col"><b>{{ w.count }}</b><i style="height: {{ (w.count * 100 / max_w) if max_w else 0 }}%"></i><span>{{ w.label }}</span></div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    <section class="card">
+      <div class="card-head"><h3>Open by priority</h3></div>
+      <div class="card-body bars">
+        {% set max_p = stats.by_priority|map(attribute="count")|max %}
+        {% for p in stats.by_priority %}
+        <div class="bar-row"><span class="row">{{ priority(p.name) }} {{ p.name|capitalize }}</span>
+          <div class="bar-track"><i style="width: {{ (p.count * 100 / max_p) if max_p else 0 }}%"></i></div><span class="muted" style="text-align: right">{{ p.count }}</span></div>
+        {% endfor %}
+      </div>
+    </section>
+  </div>
+
+  <div class="grid-2">
+    <section class="card">
+      <div class="card-head"><h3>Activity</h3><span class="small faint">events per day, last 14 days</span></div>
+      <div class="card-body">
+        {% set max_a = stats.activity|map(attribute="count")|max %}
+        <div class="columns-chart" style="height: 110px">
+          {% for d in stats.activity %}
+          <div class="col {% if not d.count %}muted-bar{% endif %}" title="{{ d.label }}: {{ d.count }}"><i style="height: {{ (d.count * 100 / max_a) if max_a else 0 }}%"></i><span>{{ d.label.split(' ')[1] }}</span></div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    <section class="card">
+      <div class="card-head"><h3>Workload</h3><span class="small faint">open tasks</span></div>
+      <ul class="list">
+        {% for row in stats.by_member|sort(attribute="open", reverse=true) %}
+        <li>{{ avatar(row.user) }}<span>{{ row.user.name }}</span><span class="spacer"></span><b style="font-weight: 500; font-variant-numeric: tabular-nums">{{ row.open }}</b></li>
+        {% endfor %}
+      </ul>
+    </section>
+  </div>
+</div>
+{% endblock %}

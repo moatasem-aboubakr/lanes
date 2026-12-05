@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, csrf, board_sketch %}
+{% block title %}Team boards{% endblock %}
+{% block content %}
+<div class="public">
+  <section class="public-main">
+    <div class="top">
+      <span class="wordmark"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lanes</span>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">
+        <span class="ic-moon">{{ icon("moon") }}</span><span class="ic-sun">{{ icon("sun") }}</span></button>
+    </div>
+    <div class="public-body">
+      <h1>See what your team is working on, and what is stuck.</h1>
+      <p class="lede">A shared Kanban board for project teams. Shape the stages to your workflow, give every task an owner and a date, and keep a record of every change.</p>
+      <div class="actions">
+        <a class="btn primary" href="{{ url_for('auth.register') }}">Create an account</a>
+        <a class="btn" href="{{ url_for('auth.login') }}">Sign in</a>
+      </div>
+      <dl class="facts">
+        <div><dt>Stages</dt><dd>Start with To Do, In Progress and Done. Rename, reorder or add your own.</dd></div>
+        <div><dt>WIP limit</dt><dd>Cap how many tasks a stage holds so work gets finished before more starts.</dd></div>
+        <div><dt>Activity</dt><dd>Every move, edit and comment is logged with who did it and when.</dd></div>
+      </dl>
+    </div>
+  </section>
+  <aside class="public-art">{{ board_sketch() }}</aside>
+</div>
+{% endblock %}

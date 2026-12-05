@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="20" width="920" height="80" rx="8" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="480.0" y="64.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111"></text>
+<text x="40" y="42.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">Client (web browser)</text>
+<rect x="40" y="52" width="270" height="36" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="175.0" y="74.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">HTML pages rendered from Views</text>
+<rect x="330" y="52" width="200" height="36" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="430.0" y="74.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">app.css (design tokens)</text>
+<rect x="550" y="52" width="370" height="36" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="735.0" y="74.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">app.js + board.js (theme, drag-and-drop → JSON API)</text>
+<line x1="480.0" y1="100.0" x2="480.0" y2="140.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)" marker-start="url(#filled)"/>
+<text x="560" y="123.8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#111111">HTTPS  (forms + fetch/JSON, CSRF token)</text>
+<rect x="20" y="140" width="920" height="400" rx="8" fill="#fcfcfc" stroke="#111111" stroke-width="1.2"/>
+<text x="40" y="162.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">Flask application  (create_app factory · Gunicorn workers)</text>
+<rect x="40" y="180" width="400" height="70" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="240.0" y="212.1" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">CONTROLLERS  src/controllers</text>
+<text x="240.0" y="225.9" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">auth · dashboard · projects · tasks · api · profile · admin</text>
+<rect x="500" y="180" width="420" height="70" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="710.0" y="212.1" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">VIEWS  src/views (Jinja2)</text>
+<text x="710.0" y="225.9" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">base · board · task panel · settings · insights · …</text>
+<line x1="440.0" y1="215.0" x2="500.0" y2="215.0" stroke="#111111" stroke-width="1.2" marker-end="url(#open)"/>
+<rect x="371.8" y="200.0" width="196.4" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="470.0" y="212.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">render(template, model data)</text>
+<rect x="40" y="290" width="400" height="80" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="240.0" y="320.2" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">SERVICES  src/services</text>
+<text x="240.0" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">auth · project · stage · task · activity · analytics · admin</text>
+<text x="240.0" y="347.8" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">permissions (RBAC) · errors</text>
+<line x1="240.0" y1="250.0" x2="240.0" y2="290.0" stroke="#111111" stroke-width="1.2" marker-end="url(#open)"/>
+<rect x="192.8" y="255.0" width="94.39999999999999" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="240.0" y="267.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">call use-case</text>
+<rect x="500" y="290" width="420" height="80" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="710.0" y="327.1" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">EVENT BUS  services/events.py (Observer)</text>
+<text x="710.0" y="340.9" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">publish(DomainEvent) → ActivityLogger, Notifier</text>
+<line x1="440.0" y1="330.0" x2="500.0" y2="330.0" stroke="#111111" stroke-width="1.2" marker-end="url(#open)"/>
+<rect x="443.2" y="315.0" width="53.6" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="470.0" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">publish</text>
+<rect x="40" y="410" width="400" height="80" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="240.0" y="440.2" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">MODELS  src/models (SQLAlchemy)</text>
+<text x="240.0" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">User · Project · Membership · Stage · Label</text>
+<text x="240.0" y="467.8" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">Task · ChecklistItem · Comment · ActivityLog · Notification</text>
+<line x1="240.0" y1="370.0" x2="240.0" y2="410.0" stroke="#111111" stroke-width="1.2" marker-end="url(#open)"/>
+<rect x="196.2" y="375.0" width="87.6" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="240.0" y="387.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">read / write</text>
+<polyline points="710.0,370.0 710.0,392.0 470.0,392.0 398.6,410.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#open)"/>
+<rect x="378.6" y="377" width="182.79999999999998" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="470" y="389.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">insert log + notifications</text>
+<rect x="500" y="410" width="420" height="80" rx="4" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="710.0" y="447.1" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">EXTENSIONS  src/extensions.py</text>
+<text x="710.0" y="460.9" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">Flask-Login (sessions) · Flask-WTF CSRF · SQLAlchemy</text>
+<rect x="250" y="555" width="460" height="36" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="480.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">Database — SQLite (development, tests) / PostgreSQL (production)</text>
+<line x1="240.0" y1="490.0" x2="400.0" y2="555.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+</svg>

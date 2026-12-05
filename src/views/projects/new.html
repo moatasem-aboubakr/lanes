@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}New project{% endblock %}
+{% block content %}
+<div class="page narrow">
+  <div class="page-head"><div><h1>New project</h1><p>You will be the owner. The board starts with To Do, In Progress (WIP 5) and Done.</p></div></div>
+  <form method="post" class="card">
+    {{ csrf() }}
+    <div class="card-body stack">
+      <div class="form-grid">
+        <div class="field"><label for="name">Project name</label>
+          <input class="input" id="name" name="name" value="{{ form.name }}" maxlength="80" required autofocus placeholder="Website Relaunch"></div>
+        <div class="field"><label for="key">Key <span class="faint">(optional)</span></label>
+          <input class="input" id="key" name="key" value="{{ form.key }}" maxlength="6" placeholder="WEB" style="text-transform: uppercase">
+          <span class="hint">Prefix for task codes, e.g. WEB-12.</span></div>
+      </div>
+      <div class="field"><label for="description">Description</label>
+        <textarea class="textarea" id="description" name="description" rows="3" maxlength="2000" placeholder="What is this project about?">{{ form.description }}</textarea></div>
+      <div class="field"><span class="label">Color</span>
+        <div class="swatches">{% for c in colors %}<label class="swatch"><input type="radio" name="color" value="{{ c }}" {% if c == form.color %}checked{% endif %} aria-label="Color {{ c }}"><span style="background: {{ c }}"></span></label>{% endfor %}</div></div>
+    </div>
+    <div class="card-foot"><span class="spacer"></span><a class="btn ghost" href="{{ url_for('dashboard.home') }}">Cancel</a><button class="btn primary" type="submit">Create project</button></div>
+  </form>
+</div>
+{% endblock %}

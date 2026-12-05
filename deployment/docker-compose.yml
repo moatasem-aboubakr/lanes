@@ -1,0 +1,51 @@
+# Local production-like stack: Lanes (Gunicorn) and PostgreSQL 16. Every compose command needs SECRET_KEY, which
+# has no default on purpose (production refuses every key published in the repository):
+#   export SECRET_KEY="$(python -c "import secrets; print(secrets.token_hex(32))")"
+#   docker compose -f deployment/docker-compose.yml up --build --wait
+# then open http://localhost:8000. Demo content for the empty database (see deployment/database/README.md):
+#   docker compose -f deployment/docker-compose.yml exec web flask --app wsgi load-sample-data
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: lanes
+      POSTGRES_PASSWORD: lanes   # reachable only inside this stack's network: the database publishes no port
+      POSTGRES_DB: lanes
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      # Over TCP: on its first start the image runs a temporary server on the Unix socket only.
+      test: ["CMD", "pg_isready", "--host=127.0.0.1", "--username=lanes", "--dbname=lanes"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    environment:
+      APP_ENV: production
+      SECRET_KEY: ${SECRET_KEY:?Set SECRET_KEY to a long random value first, as the top of this file shows}
+      DATABASE_URL: postgresql://lanes:lanes@db:5432/lanes
+      # Local compose runs over plain HTTP, so allow non-secure cookies here only.
+      LANES_INSECURE_COOKIES: "1"
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    # The image's check, made explicit here with a short interval, so that "up --wait" returns soon after the
+    # tables are created and the app answers.
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=4)"]
+      interval: 5s
+      timeout: 5s
+      start_period: 10s
+      retries: 12
+    restart: unless-stopped
+
+volumes:
+  pgdata:

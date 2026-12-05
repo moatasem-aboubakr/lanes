@@ -1,0 +1,82 @@
+============================= test session starts =============================
+collected 637 items
+
+tests\test_accessibility.py ............................................ [  6%]
+..........                                                               [  8%]
+tests\test_activity.py .......................                           [ 12%]
+tests\test_architecture.py ............................................. [ 19%]
+..............................                                           [ 23%]
+tests\test_auth.py ...................................                   [ 29%]
+tests\test_board.py .....................                                [ 32%]
+tests\test_browser.py ...................                                [ 35%]
+tests\test_config.py ...............................                     [ 40%]
+tests\test_database_files.py ...........                                 [ 42%]
+tests\test_factory.py ..........                                         [ 43%]
+tests\test_input.py .................................................... [ 51%]
+..                                                                       [ 52%]
+tests\test_integrity.py ......................                           [ 55%]
+tests\test_performance.py ....                                           [ 56%]
+tests\test_projects.py ................................                  [ 61%]
+tests\test_repositories.py ..........................                    [ 65%]
+tests\test_security.py .............................................     [ 72%]
+tests\test_sessions.py ....................                              [ 75%]
+tests\test_task_flows.py ..............                                  [ 77%]
+tests\test_tasks.py .................................................... [ 86%]
+...........                                                              [ 87%]
+tests\test_ui_permissions.py ....................                        [ 90%]
+tests\test_v2_features.py ......................................         [ 96%]
+tests\test_views.py ....................                                 [100%]
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.15.0-final-0 _______________
+
+Name                                      Stmts   Miss  Cover   Missing
+-----------------------------------------------------------------------
+src\app.py                                  195     12    94%   208, 233-234, 249, 253-259, 276
+src\cli.py                                   56      0   100%
+src\config.py                                78      0   100%
+src\controllers\__init__.py                  11      0   100%
+src\controllers\admin_controller.py          21      4    81%   22-23, 30-32
+src\controllers\api_controller.py            24      0   100%
+src\controllers\auth_controller.py           47      1    98%   22
+src\controllers\dashboard_controller.py      50      1    98%   14
+src\controllers\navigation.py                25      0   100%
+src\controllers\profile_controller.py        31      3    90%   22-24
+src\controllers\project_controller.py       206     22    89%   35-37, 225-229, 260-264, 286-287, 294-296, 305-306, 326-327
+src\controllers\task_controller.py          120      0   100%
+src\extensions.py                             2      0   100%
+src\models\__init__.py                        6      0   100%
+src\models\activity.py                       34      0   100%
+src\models\base.py                            8      0   100%
+src\models\project.py                        85      3    96%   54, 62, 130
+src\models\task.py                           92      0   100%
+src\models\user.py                           47      3    94%   55, 57, 76
+src\repositories\__init__.py                 16      0   100%
+src\repositories\activity_repository.py      61      0   100%
+src\repositories\base.py                    150      6    96%   194-198, 244
+src\repositories\project_repository.py       38      1    97%   52
+src\repositories\task_repository.py          89      0   100%
+src\repositories\user_repository.py          27      0   100%
+src\serve.py                                 17     17     0%   10-31
+src\services\__init__.py                      0      0   100%
+src\services\activity_service.py             84      0   100%
+src\services\admin_service.py                35      0   100%
+src\services\analytics_service.py            59      0   100%
+src\services\auth_service.py                117      2    98%   39, 179
+src\services\board_sorting.py                38      0   100%
+src\services\errors.py                       17      0   100%
+src\services\events.py                       22      0   100%
+src\services\formatting.py                    5      0   100%
+src\services\mentions.py                     46      0   100%
+src\services\parsing.py                      18      0   100%
+src\services\password_hasher.py              22      0   100%
+src\services\permissions.py                  42      1    98%   45
+src\services\project_service.py             137      3    98%   135, 170, 176
+src\services\sample_data_service.py          61      0   100%
+src\services\stage_service.py               153      5    97%   24, 138, 159, 194-195
+src\services\system_service.py                3      0   100%
+src\services\task_service.py                371      2    99%   231, 599
+src\wsgi.py                                   6      6     0%   6-14
+-----------------------------------------------------------------------
+TOTAL                                      2772     92    97%
+======================= 637 passed in 111.21s (0:01:51) =======================

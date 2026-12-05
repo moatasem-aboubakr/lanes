@@ -1,0 +1,102 @@
+{% from "partials/_ui.html" import icon, avatar, csrf %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+  <title>{% block title %}Lanes{% endblock %} · Lanes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  {# display=swap: text shows in a system font until the web fonts arrive (or if they cannot be loaded). #}
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+  <link rel="stylesheet" href="{{ asset('css/app.css') }}">
+  <link rel="icon" href="{{ asset('favicon.svg') }}" type="image/svg+xml">
+  <script nonce="{{ csp_nonce }}">
+    /* Apply the saved theme before first paint (light unless the user chose dark). */
+    (function () {
+      var t = "light";
+      try { t = localStorage.getItem("lanes-theme") || "light"; } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+{% set signed_in = current_user.is_authenticated %}
+{% set ep = request.endpoint or "" %}
+{% set active_pid = project.id if project is defined and project else None %}
+<body class="{% block body_class %}{% endblock %}">
+{% if signed_in %}
+<a class="skip-link" href="#main" data-skip-link>Skip to content</a>
+<div class="shell" data-shell>
+  {# Below 900 px the sidebar is a drawer: hidden (out of the tab order) until the menu button opens it. #}
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <div class="sb-head">
+      <a class="wordmark" href="{{ url_for('dashboard.home') }}"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lanes</a>
+      <button class="icon-btn sb-close" type="button" data-nav-close aria-label="Close navigation">{{ icon("x") }}</button>
+    </div>
+    <nav class="sb-nav">
+      <a class="sb-link {% if ep == 'dashboard.home' %}active{% endif %}" href="{{ url_for('dashboard.home') }}">{{ icon("home") }} Home</a>
+      <a class="sb-link {% if ep == 'dashboard.my_tasks' %}active{% endif %}" href="{{ url_for('dashboard.my_tasks') }}">{{ icon("check-square") }} My tasks</a>
+      {# Names that contain the visible text ("Inbox 3 unread"), so speech input can say what it sees. #}
+      <a class="sb-link {% if ep == 'dashboard.notifications' %}active{% endif %}" href="{{ url_for('dashboard.notifications') }}">{{ icon("inbox") }} Inbox
+        {% if unread_notifications %}<span class="count">{{ unread_notifications if unread_notifications < 100 else "99+" }}<span class="sr-only"> unread</span></span>{% endif %}</a>
+      <a class="sb-link {% if ep == 'dashboard.search' %}active{% endif %}" href="{{ url_for('dashboard.search') }}">{{ icon("search") }} Search</a>
+    </nav>
+    <div class="sb-section">
+      <div class="sb-label"><span class="eyebrow">Projects</span><span class="spacer"></span>
+        <a class="icon-btn" href="{{ url_for('projects.new') }}" aria-label="New project" title="New project">{{ icon("plus", "sm") }}</a></div>
+      {% for p in sidebar_projects %}
+      <a class="sb-project {% if p.id == active_pid %}active{% endif %}" href="{{ url_for('projects.board', project_id=p.id) }}">
+        <span class="swatch-dot" style="--c: {{ p.color }}"></span><span class="name">{{ p.name }}</span><span class="key">{{ p.key }}</span></a>
+      {% else %}
+      <p class="sb-empty">Projects you create or join appear here.</p>
+      {% endfor %}
+    </div>
+    <div class="sb-foot">
+      <details class="menu" style="flex: 1; min-width: 0">
+        <summary class="sb-user">{{ avatar(current_user, "md") }}
+          <span class="who"><div style="font-weight: 600">{{ current_user.name }}</div><div class="small faint">{{ current_user.email }}</div></span>
+          <span class="sr-only">Account menu</span></summary>
+        <div class="menu-panel">
+          <a class="menu-item" href="{{ url_for('profile.show') }}">{{ icon("user") }} Profile</a>
+          {% if current_user.is_admin %}<a class="menu-item" href="{{ url_for('admin.users') }}">{{ icon("shield") }} Administration</a>{% endif %}
+          <form method="post" action="{{ url_for('auth.logout') }}">{{ csrf() }}
+            <button class="menu-item danger" type="submit">{{ icon("logout") }} Sign out</button>
+          </form>
+        </div>
+      </details>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme" title="Theme">
+        <span class="ic-moon">{{ icon("moon") }}</span><span class="ic-sun">{{ icon("sun") }}</span></button>
+    </div>
+  </aside>
+  <div class="nav-scrim" data-nav-close></div>
+  <div class="main">
+    <header class="mobilebar">
+      <button class="icon-btn" type="button" data-nav-open aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">{{ icon("menu") }}</button>
+      <a class="wordmark" href="{{ url_for('dashboard.home') }}"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lanes</a>
+      <span class="spacer"></span>
+      <a class="icon-btn" href="{{ url_for('dashboard.notifications') }}">{{ icon("inbox") }}<span class="sr-only">Inbox</span>
+        {% if unread_notifications %}<span class="badge-dot">{{ unread_notifications if unread_notifications < 100 else "99+" }}<span class="sr-only"> unread</span></span>{% endif %}</a>
+    </header>
+{% else %}
+<div class="bare">
+  <div class="main">
+{% endif %}
+    <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
+  </div>
+</div>
+
+<div class="toasts" aria-live="polite">
+  {% for category, message in get_flashed_messages(with_categories=true) %}
+  <div class="toast {{ category }}" role="status">
+    {% if category == "error" %}{{ icon("x") }}{% else %}{{ icon("check") }}{% endif %}
+    <span>{{ message }}</span>
+    <button type="button" data-dismiss aria-label="Dismiss">{{ icon("x", "sm") }}</button>
+  </div>
+  {% endfor %}
+</div>
+
+<script src="{{ asset('js/app.js') }}" defer></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>
