@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}My tasks{% endblock %}
+{% block content %}
+<div class="page">
+  <div class="page-head">
+    <div><h1>My tasks</h1><p>Everything assigned to you across active projects, ordered by due date.</p></div>
+    <a class="btn sm" href="{{ url_for('dashboard.my_tasks', done='0' if include_done else '1') }}">
+      {{ icon("check", "sm") }} {{ "Hide completed" if include_done else "Show completed" }}</a>
+  </div>
+  {% set sections = [("overdue", "Overdue", "danger"), ("soon", "Due soon", "warn"), ("later", "Upcoming", ""), ("none", "No due date", ""), ("done", "Completed", "ok")] %}
+  {% set ns = namespace(any=false) %}
+  <div class="stack" style="gap: 24px">
+    {% for key, title, tone in sections %}{% if groups[key] %}{% set ns.any = true %}
+    <section>
+      <div class="section-title">{{ title }} <span class="tag {{ tone }}">{{ groups[key]|length }}</span></div>
+      <div class="card">{% for task in groups[key] %}{{ task_row(task) }}{% endfor %}</div>
+    </section>
+    {% endif %}{% endfor %}
+    {% if not ns.any %}
+    <div class="card empty"><h2>You're all clear</h2><p>No open tasks are assigned to you.</p></div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 891 773" width="891" height="773">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(26,0)">
+<line x1="47.5" y1="50.0" x2="47.5" y2="764.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="14.0" y="10" width="67" height="40" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="47.5" y="34.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">Browser</text>
+<line x1="150.0" y1="50.0" x2="150.0" y2="764.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="97.0" y="10" width="106" height="40" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="150.0" y="26.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«blueprint»</text>
+<text x="150.0" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">task_controller</text>
+<line x1="265.0" y1="50.0" x2="265.0" y2="764.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="219.0" y="10" width="92" height="40" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="265.0" y="26.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«service»</text>
+<text x="265.0" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">task_service</text>
+<line x1="363.0" y1="50.0" x2="363.0" y2="764.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="327.0" y="10" width="72" height="40" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="363.0" y="26.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«service»</text>
+<text x="363.0" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">mentions</text>
+<line x1="457.0" y1="50.0" x2="457.0" y2="764.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="418.0" y="10" width="78" height="40" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="457.0" y="26.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«subject»</text>
+<text x="457.0" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">:EventBus</text>
+<line x1="567.0" y1="50.0" x2="567.0" y2="764.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="512.0" y="10" width="110" height="40" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="567.0" y="26.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«observer»</text>
+<text x="567.0" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">activity_service</text>
+<line x1="690.0" y1="50.0" x2="690.0" y2="764.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="638.0" y="10" width="104" height="40" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="690.0" y="26.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«model»</text>
+<text x="690.0" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">member : User</text>
+<line x1="803.5" y1="50.0" x2="803.5" y2="764.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="758.0" y="10" width="91" height="40" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="803.5" y="26.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«repository»</text>
+<text x="803.5" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">notifications</text>
+<line x1="47.5" y1="112.0" x2="150.0" y2="112.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="9.1" y="92.1" width="179.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="98.75" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">POST /tasks/7/comments (body)</text>
+<line x1="150.0" y1="140.0" x2="265.0" y2="140.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="120.1" y="120.1" width="174.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="207.5" y="132.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">add_comment(user, task, body)</text>
+<line x1="265.0" y1="168.0" x2="363.0" y2="168.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="216.3" y="148.1" width="195.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="314.0" y="160.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">mentioned_members(project, body)</text>
+<line x1="363.0" y1="196.0" x2="265.0" y2="196.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="249.2" y="176.1" width="129.5" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="314.0" y="188.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">members it @mentions</text>
+<line x1="47.5" y1="252.0" x2="150.0" y2="252.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="-7.3" y="232.1" width="212.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="98.75" y="244.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">POST /tasks/7/comments/3/edit (body)</text>
+<line x1="150.0" y1="280.0" x2="265.0" y2="280.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="113.8" y="260.1" width="187.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="207.5" y="272.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">edit_comment(user, task, 3, body)</text>
+<line x1="265.0" y1="308.0" x2="363.0" y2="308.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="198.6" y="288.1" width="230.8" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="314.0" y="300.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">mentioned_members() of old and new text</text>
+<line x1="363.0" y1="336.0" x2="265.0" y2="336.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="213.3" y="316.1" width="201.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="314.0" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">members only the new text mentions</text>
+<polyline points="265.0,404.0 295.0,404.0 295.0,418.0 266.5,418.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="298.0" y="403.3" width="363.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="301.0" y="415.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">comments.add(Comment), or comment.edit(body): edited_at = now</text>
+<line x1="265.0" y1="446.2" x2="457.0" y2="446.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="237.3" y="426.3" width="247.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="361.0" y="438.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">publish(comment.created or comment.edited)</text>
+<line x1="457.0" y1="474.2" x2="567.0" y2="474.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="451.7" y="454.3" width="120.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="512.0" y="466.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">record_activity(event)</text>
+<line x1="457.0" y1="502.2" x2="567.0" y2="502.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="374.9" y="482.3" width="274.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="512.0" y="494.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">notify_comment(event) or notify_mentioned(event)</text>
+<line x1="567.0" y1="558.2" x2="690.0" y2="558.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="562.8" y="538.3" width="131.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="628.5" y="550.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">wants_notification(kind)</text>
+<line x1="690.0" y1="586.2" x2="567.0" y2="586.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="547.8" y="566.3" width="161.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="628.5" y="578.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">False when the kind is muted</text>
+<line x1="567.0" y1="642.2" x2="803.5" y2="642.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="543.5" y="622.3" width="283.5" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="685.25" y="634.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">add(Notification(kind=&quot;mentioned&quot; or &quot;commented&quot;))</text>
+<line x1="265.0" y1="718.2" x2="150.0" y2="718.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="179.8" y="698.3" width="55.3" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="207.5" y="710.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">comment</text>
+<line x1="150.0" y1="746.2" x2="47.5" y2="746.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="-4.0" y="726.3" width="205.5" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="98.75" y="738.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">302: the board, panel at the comment</text>
+<rect x="-17.3" y="68" width="456.7" height="280.0" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="-17.3,68.0 15.7,68.0 15.7,81.0 7.7,89.0 -17.3,89.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="-10.3" y="82.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">alt</text>
+<rect x="20.7" y="71.3" width="87.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="23.7" y="83.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[new comment]</text>
+<line x1="-17.3" y1="208.0" x2="439.4" y2="208.0" stroke="#555555" stroke-width="1.1" stroke-dasharray="6,4"/>
+<rect x="-12.3" y="211.3" width="104.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="-9.3" y="223.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[the author edits it]</text>
+<rect x="533.5" y="598.2" width="303.5" height="56.0" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="533.5,598.2 570.5,598.2 570.5,611.2 562.5,619.2 533.5,619.2" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="540.5" y="612.9" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">opt</text>
+<rect x="575.5" y="601.5" width="66.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="578.5" y="613.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[not muted]</text>
+<rect x="523.5" y="514.2" width="323.5" height="156.0" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="523.5,514.2 567.5,514.2 567.5,527.2 559.5,535.2 523.5,535.2" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="530.5" y="528.9" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">loop</text>
+<rect x="572.5" y="517.5" width="240.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="575.5" y="529.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[mentioned members, then other assignees]</text>
+<rect x="120.0" y="364.0" width="737.0" height="322.2" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="120.0,364.0 177.0,364.0 177.0,377.0 169.0,385.0 120.0,385.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="127.0" y="378.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">critical</text>
+<rect x="182.0" y="367.3" width="238.8" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="185.0" y="379.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[project lock held until the unit of work ends]</text>
+</g>
+</svg>

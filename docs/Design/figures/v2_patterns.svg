@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1276" width="900" height="1276">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="10" y="10" width="880" height="334" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="10.0,10.0 141.0,10.0 141.0,23.0 133.0,31.0 10.0,31.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="17" y="24.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">Application Factory</text>
+<rect x="24" y="44" width="250" height="143" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="44" width="250" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="149.0" y="59.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«module»</text>
+<text x="149.0" y="74.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">app</text>
+<text x="32" y="99.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">create_app(config_name, overrides): Flask</text>
+<text x="32" y="115.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">_init_security(app)</text>
+<text x="32" y="131.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">_init_login(app)</text>
+<text x="32" y="147.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">_init_services(app)</text>
+<text x="32" y="163.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">_register_error_handlers(app)</text>
+<text x="32" y="179.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">_register_template_helpers(app)</text>
+<rect x="24" y="236" width="250" height="87" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="236" width="250" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="149.0" y="251.8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«module»</text>
+<text x="149.0" y="266.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">config</text>
+<text x="32" y="291.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">CONFIGS: dict[str, type[BaseConfig]]</text>
+<line x1="24.0" y1="299.0" x2="274.0" y2="299.0" stroke="#111111" stroke-width="1.2"/>
+<text x="32" y="315.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">get_config(name): type[BaseConfig]</text>
+<rect x="300" y="44" width="270" height="170" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="300" y="44" width="270" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="435.0" y="61.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">BaseConfig</text>
+<text x="308" y="86.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">AUTO_CREATE_SCHEMA = True</text>
+<text x="308" y="102.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">PASSWORD_HASH_METHOD = &quot;scrypt&quot;</text>
+<text x="308" y="118.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">PERMANENT_SESSION_LIFETIME = 8 h</text>
+<text x="308" y="134.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">REMEMBER_COOKIE_DURATION = 14 days</text>
+<text x="308" y="150.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">DUE_SOON_DAYS = 2</text>
+<line x1="300.0" y1="158.0" x2="570.0" y2="158.0" stroke="#111111" stroke-width="1.2"/>
+<text x="308" y="174.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">init_app(app)</text>
+<text x="308" y="190.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">secret_key(): str</text>
+<text x="308" y="206.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">database_uri(app): str</text>
+<rect x="614" y="44" width="262" height="50" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="614" y="44" width="262" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="745.0" y="61.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">DevelopmentConfig</text>
+<text x="622" y="86.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">DEBUG = True</text>
+<rect x="614" y="106" width="262" height="106" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="614" y="106" width="262" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="745.0" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">ProductionConfig</text>
+<text x="622" y="148.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">AUTO_CREATE_SCHEMA = False</text>
+<text x="622" y="164.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">SESSION_COOKIE_SECURE = True</text>
+<line x1="614.0" y1="172.0" x2="876.0" y2="172.0" stroke="#111111" stroke-width="1.2"/>
+<text x="622" y="188.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">init_app(app)</text>
+<text x="622" y="204.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">secret_key(): str</text>
+<rect x="614" y="224" width="262" height="106" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="614" y="224" width="262" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="745.0" y="241.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">TestingConfig</text>
+<text x="622" y="266.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">TESTING = True</text>
+<text x="622" y="282.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">WTF_CSRF_ENABLED = False</text>
+<text x="622" y="298.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">PASSWORD_HASH_METHOD = &quot;pbkdf2:…&quot;</text>
+<line x1="614.0" y1="306.0" x2="876.0" y2="306.0" stroke="#111111" stroke-width="1.2"/>
+<text x="622" y="322.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">database_uri(app): str</text>
+<line x1="592.0" y1="69.0" x2="592.0" y2="277.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="592.0" y1="69.0" x2="614.0" y2="69.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="592.0" y1="159.0" x2="614.0" y2="159.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="592.0" y1="277.0" x2="614.0" y2="277.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="592.0" y1="128.0" x2="570.0" y2="128.0" stroke="#111111" stroke-width="1.2" marker-end="url(#triangle)"/>
+<line x1="130.0" y1="187.0" x2="130.0" y2="236.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="135" y="204.6" width="119.8" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="138" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">get_config(APP_ENV)</text>
+<line x1="274.0" y1="70.0" x2="300.0" y2="70.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<polyline points="274.0,282.0 287.0,282.0 287.0,150.0 300.0,150.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<polygon points="300.0,244.0 561.0,244.0 570.0,253.0 570.0,326.0 300.0,326.0" fill="#fffef6" stroke="#111111" stroke-width="1.2"/>
+<polyline points="561.0,244.0 561.0,253.0 570.0,253.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="307" y="261.4" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">create_app() builds one app per call:</text>
+<text x="307" y="275.2" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">it binds extensions.db, registers the</text>
+<text x="307" y="289.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">blueprints, error handlers and CLI,</text>
+<text x="307" y="302.8" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">and stores app.extensions[&quot;event_bus&quot;]</text>
+<text x="307" y="316.6" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">and app.extensions[&quot;password_hasher&quot;]</text>
+<rect x="10" y="360" width="880" height="258" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="10.0,360.0 74.0,360.0 74.0,373.0 66.0,381.0 10.0,381.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="17" y="374.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">Adapter</text>
+<rect x="24" y="394" width="244" height="95" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="394" width="244" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="146.0" y="409.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«service»</text>
+<text x="146.0" y="424.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">auth_service</text>
+<text x="32" y="449.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">authenticate(email, password): User</text>
+<text x="32" y="465.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">register(name, email, password, …)</text>
+<text x="32" y="481.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">change_password(user, current, new, …)</text>
+<rect x="300" y="394" width="290" height="90" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="300" y="394" width="290" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="445.0" y="411.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111" font-style="italic">PasswordHasher</text>
+<text x="308" y="436.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">/dummy_hash: str</text>
+<line x1="300.0" y1="444.0" x2="590.0" y2="444.0" stroke="#111111" stroke-width="1.2"/>
+<text x="308" y="460.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111" font-style="italic">hash(password): str {abstract}</text>
+<text x="308" y="476.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111" font-style="italic">verify(password_hash, password): bool {abstract}</text>
+<rect x="300" y="514" width="290" height="90" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="300" y="514" width="290" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="445.0" y="531.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">WerkzeugPasswordHasher</text>
+<text x="308" y="556.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">method: str</text>
+<line x1="300.0" y1="564.0" x2="590.0" y2="564.0" stroke="#111111" stroke-width="1.2"/>
+<text x="308" y="580.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">hash(password): str</text>
+<text x="308" y="596.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">verify(password_hash, password): bool</text>
+<rect x="616" y="514" width="260" height="79" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="616" y="514" width="260" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="746.0" y="529.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«library»</text>
+<text x="746.0" y="544.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">werkzeug.security</text>
+<text x="624" y="569.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">generate_password_hash(password, method)</text>
+<text x="624" y="585.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">check_password_hash(pwhash, password)</text>
+<line x1="268.0" y1="440.0" x2="300.0" y2="440.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<line x1="445.0" y1="514.0" x2="445.0" y2="484.0" stroke="#111111" stroke-width="1.2" marker-end="url(#triangle)"/>
+<line x1="590.0" y1="560.0" x2="616.0" y2="560.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<polygon points="616.0,394.0 867.0,394.0 876.0,403.0 876.0,476.0 616.0,476.0" fill="#fffef6" stroke="#111111" stroke-width="1.2"/>
+<polyline points="867.0,394.0 867.0,403.0 876.0,403.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="623" y="411.4" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">Target: PasswordHasher</text>
+<text x="623" y="425.2" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">Adapter: WerkzeugPasswordHasher</text>
+<text x="623" y="439.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">Adaptee: werkzeug.security</text>
+<text x="623" y="452.8" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">Client: auth_service, through</text>
+<text x="623" y="466.6" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">get_password_hasher()</text>
+<rect x="10" y="634" width="880" height="312" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="10.0,634.0 77.0,634.0 77.0,647.0 69.0,655.0 10.0,655.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="17" y="648.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">Strategy</text>
+<rect x="24" y="668" width="170" height="87" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="668" width="170" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="109.0" y="683.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«context»</text>
+<text x="109.0" y="698.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">TaskFilter</text>
+<text x="32" y="723.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">sort: SortStrategy</text>
+<line x1="24.0" y1="731.0" x2="194.0" y2="731.0" stroke="#111111" stroke-width="1.2"/>
+<text x="32" y="747.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">as_args(): dict[str, str]</text>
+<rect x="24" y="790" width="260" height="103" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="790" width="260" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="154.0" y="805.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«module»</text>
+<text x="154.0" y="820.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">board_sorting</text>
+<text x="32" y="845.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">SORT_STRATEGIES: dict[str, SortStrategy]</text>
+<text x="32" y="861.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">DEFAULT_SORT: SortStrategy</text>
+<line x1="24.0" y1="869.0" x2="284.0" y2="869.0" stroke="#111111" stroke-width="1.2"/>
+<text x="32" y="885.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">get_sort_strategy(key): SortStrategy</text>
+<rect x="360" y="668" width="230" height="106" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="360" y="668" width="230" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="475.0" y="685.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111" font-style="italic">SortStrategy</text>
+<text x="368" y="710.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">key: str</text>
+<text x="368" y="726.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">label: str</text>
+<text x="368" y="742.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">allows_reorder: bool = False</text>
+<line x1="360.0" y1="750.0" x2="590.0" y2="750.0" stroke="#111111" stroke-width="1.2"/>
+<text x="368" y="766.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111" font-style="italic">sort(tasks): list[Task] {abstract}</text>
+<rect x="296" y="840" width="134" height="90" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="296" y="840" width="134" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="363.0" y="857.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">ManualOrder</text>
+<text x="304" y="882.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">key = &quot;manual&quot;</text>
+<text x="304" y="898.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">allows_reorder = True</text>
+<line x1="296.0" y1="906.0" x2="430.0" y2="906.0" stroke="#111111" stroke-width="1.2"/>
+<text x="304" y="922.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">sort(tasks)</text>
+<rect x="440" y="840" width="97" height="74" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="440" y="840" width="97" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="488.5" y="857.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">PriorityOrder</text>
+<text x="448" y="882.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">key = &quot;priority&quot;</text>
+<line x1="440.0" y1="890.0" x2="537.0" y2="890.0" stroke="#111111" stroke-width="1.2"/>
+<text x="448" y="906.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">sort(tasks)</text>
+<rect x="547" y="840" width="105" height="74" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="547" y="840" width="105" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="599.5" y="857.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">DueDateOrder</text>
+<text x="555" y="882.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">key = &quot;due&quot;</text>
+<line x1="547.0" y1="890.0" x2="652.0" y2="890.0" stroke="#111111" stroke-width="1.2"/>
+<text x="555" y="906.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">sort(tasks)</text>
+<rect x="662" y="840" width="158" height="74" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="662" y="840" width="158" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="741.0" y="857.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">RecentlyUpdatedOrder</text>
+<text x="670" y="882.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">key = &quot;updated&quot;</text>
+<line x1="662.0" y1="890.0" x2="820.0" y2="890.0" stroke="#111111" stroke-width="1.2"/>
+<text x="670" y="906.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">sort(tasks)</text>
+<line x1="363.0" y1="814.0" x2="741.0" y2="814.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="363.0" y1="814.0" x2="363.0" y2="840.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="488.5" y1="814.0" x2="488.5" y2="840.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="599.5" y1="814.0" x2="599.5" y2="840.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="741.0" y1="814.0" x2="741.0" y2="840.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="475.0" y1="814.0" x2="475.0" y2="774.0" stroke="#111111" stroke-width="1.2" marker-end="url(#triangle)"/>
+<line x1="194.0" y1="700.0" x2="360.0" y2="700.0" stroke="#111111" stroke-width="1.2"/>
+<text x="352" y="695.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#111111">sort</text>
+<text x="352" y="716.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#111111">1</text>
+<line x1="100.0" y1="755.0" x2="100.0" y2="790.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="105" y="765.6" width="102.5" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="108" y="777.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">get_sort_strategy()</text>
+<polyline points="284.0,800.0 380.0,800.0 380.0,774.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<polygon points="616.0,668.0 867.0,668.0 876.0,677.0 876.0,750.0 616.0,750.0" fill="#fffef6" stroke="#111111" stroke-width="1.2"/>
+<polyline points="867.0,668.0 867.0,677.0 876.0,677.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="623" y="685.4" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">task_service.board_tasks() calls</text>
+<text x="623" y="699.2" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">task_filter.sort.sort(tasks) for</text>
+<text x="623" y="713.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">each column without knowing the</text>
+<text x="623" y="726.8" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">order; the board drags cards only</text>
+<text x="623" y="740.6" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">while sort.allows_reorder</text>
+<rect x="10" y="962" width="600" height="304" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="10.0,962.0 81.0,962.0 81.0,975.0 73.0,983.0 10.0,983.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="17" y="976.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">Observer</text>
+<rect x="24" y="996" width="230" height="90" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="996" width="230" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="139.0" y="1013.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">EventBus</text>
+<text x="32" y="1038.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">_subscribers: dict[str, list[Handler]]</text>
+<line x1="24.0" y1="1046.0" x2="254.0" y2="1046.0" stroke="#111111" stroke-width="1.2"/>
+<text x="32" y="1062.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">subscribe(event_name, handler)</text>
+<text x="32" y="1078.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">publish(event: DomainEvent)</text>
+<rect x="24" y="1122" width="230" height="127" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="1122" width="230" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="139.0" y="1137.8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«dataclass»</text>
+<text x="139.0" y="1152.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">DomainEvent</text>
+<text x="32" y="1177.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">name, summary, entity_type: str</text>
+<text x="32" y="1193.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">project: Project</text>
+<text x="32" y="1209.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">actor: User</text>
+<text x="32" y="1225.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">entity_id: int?</text>
+<text x="32" y="1241.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">data: dict</text>
+<rect x="330" y="996" width="266" height="143" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="330" y="996" width="266" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="463.0" y="1011.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«observer»</text>
+<text x="463.0" y="1026.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">activity_service</text>
+<text x="338" y="1051.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">record_activity(event)  ← &quot;*&quot;</text>
+<text x="338" y="1067.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">notify_assigned(event)  ← &quot;task.assigned&quot;</text>
+<text x="338" y="1083.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">notify_comment(event)  ← &quot;comment.created&quot;</text>
+<text x="338" y="1099.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">notify_mentioned(event)  ← &quot;comment.edited&quot;</text>
+<text x="338" y="1115.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">notify_added(event)  ← &quot;member.added&quot;</text>
+<text x="338" y="1131.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">register_observers(bus)</text>
+<rect x="330" y="1172" width="266" height="63" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="330" y="1172" width="266" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="463.0" y="1187.8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«module»</text>
+<text x="463.0" y="1202.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">events</text>
+<text x="338" y="1227.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">publish(event): the app&#x27;s EventBus</text>
+<line x1="330.0" y1="1030.0" x2="254.0" y2="1030.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="260.6" y="1010.6" width="62.9" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="292" y="1022.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">subscribe()</text>
+<line x1="254.0" y1="1066.0" x2="330.0" y2="1066.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="277.5" y="1046.6" width="29.0" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="292" y="1058.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">calls</text>
+<line x1="120.0" y1="1086.0" x2="120.0" y2="1122.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="125" y="1096.6" width="61.0" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="128" y="1108.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">dispatches</text>
+<polyline points="330.0,1205.0 280.0,1205.0 280.0,1076.0 254.0,1076.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<text x="463.0" y="1254.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#555555">called by task_service, project_service, stage_service</text>
+<rect x="626" y="962" width="264" height="304" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="626.0,962.0 699.0,962.0 699.0,975.0 691.0,983.0 626.0,983.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="633" y="976.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">Singleton</text>
+<rect x="640" y="996" width="236" height="63" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="640" y="996" width="236" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="758.0" y="1011.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«module»</text>
+<text x="758.0" y="1026.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">extensions</text>
+<text x="648" y="1051.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">db: SQLAlchemy = SQLAlchemy()</text>
+<polygon points="640.0,1080.0 867.0,1080.0 876.0,1089.0 876.0,1190.0 640.0,1190.0" fill="#fffef6" stroke="#111111" stroke-width="1.2"/>
+<polyline points="867.0,1080.0 867.0,1089.0 876.0,1089.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="647" y="1097.6" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">one database handle per process:</text>
+<text x="647" y="1111.4" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">repositories.init_app(app) binds</text>
+<text x="647" y="1125.2" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">it to each app, and only the</text>
+<text x="647" y="1139.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">repositories use db.session.</text>
+<text x="647" y="1152.8" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">repositories/__init__.py also</text>
+<text x="647" y="1166.6" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">shares one stateless instance</text>
+<text x="647" y="1180.4" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">of each repository class.</text>
+</svg>

@@ -1,0 +1,268 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1250" width="900" height="1250">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="880" y="24.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" fill="#555555">dashed arrow: «use» dependency · hollow triangle: generalization</text>
+<rect x="10" y="10" width="83" height="20" rx="0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="51.5" y="24.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#111111">controllers</text>
+<rect x="10" y="30" width="880" height="196" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<rect x="24" y="44" width="182" height="135" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="44" width="182" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="115.0" y="59.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«blueprint»</text>
+<text x="115.0" y="74.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">auth_controller</text>
+<text x="32" y="99.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">name = &quot;auth&quot;</text>
+<line x1="24.0" y1="107.0" x2="206.0" y2="107.0" stroke="#111111" stroke-width="1.2"/>
+<text x="32" y="123.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">register(): GET, POST /register</text>
+<text x="32" y="139.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">login(): GET, POST /login</text>
+<text x="32" y="155.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">logout(): POST /logout</text>
+<text x="32" y="171.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">start_session(user, remember)</text>
+<rect x="225" y="44" width="210" height="167" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="225" y="44" width="210" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="330.0" y="59.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«blueprint»</text>
+<text x="330.0" y="74.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">task_controller</text>
+<text x="233" y="99.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">name = &quot;tasks&quot;</text>
+<line x1="225.0" y1="107.0" x2="435.0" y2="107.0" stroke="#111111" stroke-width="1.2"/>
+<text x="233" y="123.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">create(project_id)</text>
+<text x="233" y="139.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">update(task_id)</text>
+<text x="233" y="155.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">duplicate(task_id)</text>
+<text x="233" y="171.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">reorder(task_id)</text>
+<text x="233" y="187.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">add_comment(task_id)</text>
+<text x="233" y="203.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">edit_comment(task_id, comment_id)</text>
+<rect x="454" y="44" width="167" height="119" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="454" y="44" width="167" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="537.5" y="59.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«blueprint»</text>
+<text x="537.5" y="74.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">api_controller</text>
+<text x="462" y="99.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">name = &quot;api&quot;</text>
+<text x="462" y="115.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">url_prefix = &quot;/api&quot;</text>
+<line x1="454.0" y1="123.0" x2="621.0" y2="123.0" stroke="#111111" stroke-width="1.2"/>
+<text x="462" y="139.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">task_detail(task_id): GET</text>
+<text x="462" y="155.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">move(task_id): POST JSON</text>
+<rect x="640" y="44" width="236" height="167" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="640" y="44" width="236" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="758.0" y="59.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«blueprint»</text>
+<text x="758.0" y="74.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">project_controller</text>
+<text x="648" y="99.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">name = &quot;projects&quot;</text>
+<text x="648" y="115.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">url_prefix = &quot;/projects&quot;</text>
+<line x1="640.0" y1="123.0" x2="876.0" y2="123.0" stroke="#111111" stroke-width="1.2"/>
+<text x="648" y="139.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">board(project_id)</text>
+<text x="648" y="155.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">board_page(project, task_id, draft)</text>
+<text x="648" y="171.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">settings(project_id)</text>
+<text x="648" y="187.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">add_member(project_id)</text>
+<text x="648" y="203.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">export(project_id)</text>
+<text x="482" y="183.1" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#555555">also: dashboard,</text>
+<text x="482" y="196.9" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#555555">profile, admin</text>
+<rect x="10" y="246" width="69" height="20" rx="0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="44.5" y="260.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#111111">services</text>
+<rect x="10" y="266" width="880" height="438" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<rect x="24" y="280" width="266" height="127" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="280" width="266" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="157.0" y="295.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«service»</text>
+<text x="157.0" y="310.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">auth_service</text>
+<text x="32" y="335.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">register(name, email, password, …): User</text>
+<text x="32" y="351.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">authenticate(email, password): User</text>
+<text x="32" y="367.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">user_for_session(session_id): User?</text>
+<text x="32" y="383.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">sign_out(user)</text>
+<text x="32" y="399.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">change_password(user, current, new, …)</text>
+<rect x="306" y="280" width="290" height="175" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="306" y="280" width="290" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="451.0" y="295.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«service»</text>
+<text x="451.0" y="310.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">task_service</text>
+<text x="314" y="335.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">get_task(user, task_id, permission): Task</text>
+<text x="314" y="351.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">create_task(actor, project, title, …): Task</text>
+<text x="314" y="367.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">update_task(actor, task, …, version, estimate)</text>
+<text x="314" y="383.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">move_task(actor, task, stage_id, position)</text>
+<text x="314" y="399.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">duplicate_task(actor, task): Task</text>
+<text x="314" y="415.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">add_comment(actor, task, body): Comment</text>
+<text x="314" y="431.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">edit_comment(actor, task, comment_id, body)</text>
+<text x="314" y="447.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">board_tasks(project, task_filter): dict</text>
+<rect x="626" y="280" width="250" height="111" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="626" y="280" width="250" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="751.0" y="295.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«service»</text>
+<text x="751.0" y="310.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">project_service</text>
+<text x="634" y="335.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">get_project(user, project_id, permission)</text>
+<text x="634" y="351.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">get_project_with_board(user, project_id)</text>
+<text x="634" y="367.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">create_project(owner, name, …): Project</text>
+<text x="634" y="383.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">add_member(actor, project, email, role)</text>
+<line x1="110.0" y1="179.0" x2="110.0" y2="280.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<line x1="380.0" y1="211.0" x2="380.0" y2="280.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<line x1="470.0" y1="163.0" x2="470.0" y2="280.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<line x1="780.0" y1="211.0" x2="780.0" y2="280.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<line x1="660.0" y1="211.0" x2="580.0" y2="280.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="24" y="480" width="120" height="79" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="480" width="120" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="84.0" y="495.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«exception»</text>
+<text x="84.0" y="510.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">ServiceError</text>
+<text x="32" y="535.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">message: str</text>
+<text x="32" y="551.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">status_code: int</text>
+<rect x="184" y="480" width="124" height="49" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="184" y="480" width="124" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="246.0" y="497.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">ValidationError</text>
+<text x="192" y="521.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">status_code = 400</text>
+<line x1="164.0" y1="504.5" x2="184.0" y2="504.5" stroke="#111111" stroke-width="1.2"/>
+<rect x="184" y="534" width="124" height="49" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="184" y="534" width="124" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="246.0" y="551.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">PermissionDenied</text>
+<text x="192" y="575.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">status_code = 403</text>
+<line x1="164.0" y1="558.5" x2="184.0" y2="558.5" stroke="#111111" stroke-width="1.2"/>
+<rect x="184" y="588" width="124" height="49" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="184" y="588" width="124" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="246.0" y="605.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">NotFound</text>
+<text x="192" y="629.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">status_code = 404</text>
+<line x1="164.0" y1="612.5" x2="184.0" y2="612.5" stroke="#111111" stroke-width="1.2"/>
+<rect x="184" y="642" width="124" height="49" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="184" y="642" width="124" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="246.0" y="659.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">Conflict</text>
+<text x="192" y="683.5" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">status_code = 409</text>
+<line x1="164.0" y1="666.5" x2="184.0" y2="666.5" stroke="#111111" stroke-width="1.2"/>
+<line x1="164.0" y1="504.0" x2="164.0" y2="666.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="164.0" y1="519.5" x2="144.0" y2="519.5" stroke="#111111" stroke-width="1.2" marker-end="url(#triangle)"/>
+<rect x="326" y="480" width="199" height="138" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="326" y="480" width="199" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="425.5" y="497.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">TaskFilter</text>
+<text x="334" y="522.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">q, assignee, label, priority, due: str</text>
+<text x="334" y="538.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">show_archived: bool</text>
+<text x="334" y="554.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">sort: SortStrategy</text>
+<line x1="326.0" y1="562.0" x2="525.0" y2="562.0" stroke="#111111" stroke-width="1.2"/>
+<text x="334" y="578.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">criteria(): TaskCriteria</text>
+<text x="334" y="594.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">as_args(): dict[str, str]</text>
+<text x="334" y="610.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">/active: bool</text>
+<rect x="626" y="480" width="250" height="151" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="626" y="480" width="250" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="751.0" y="495.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«service»</text>
+<text x="751.0" y="510.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">permissions</text>
+<text x="634" y="535.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">PERMISSIONS: dict[str, str]</text>
+<line x1="626.0" y1="543.0" x2="876.0" y2="543.0" stroke="#111111" stroke-width="1.2"/>
+<text x="634" y="559.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">require(user, project, permission)</text>
+<text x="634" y="575.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">allowed(user, project, permission): bool</text>
+<text x="634" y="591.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">capabilities(user, project): dict</text>
+<text x="634" y="607.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">locked(project) «context manager»</text>
+<text x="634" y="623.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">changing(project) «context manager»</text>
+<line x1="420.0" y1="455.0" x2="420.0" y2="480.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="425" y="460.6" width="50.7" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="428" y="472.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111" font-style="italic">«create»</text>
+<line x1="586.0" y1="455.0" x2="650.0" y2="480.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<line x1="780.0" y1="391.0" x2="780.0" y2="480.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="10" y="724" width="89" height="20" rx="0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="54.5" y="738.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#111111">repositories</text>
+<rect x="10" y="744" width="880" height="398" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<line x1="200.0" y1="704.0" x2="200.0" y2="744.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="205" y="716.6" width="37.3" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="208" y="728.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111" font-style="italic">«use»</text>
+<rect x="24" y="758" width="226" height="143" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="758" width="226" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="137.0" y="773.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«module»</text>
+<text x="137.0" y="788.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">base</text>
+<text x="32" y="813.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">transaction() «unit of work»</text>
+<text x="32" y="829.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">flush()</text>
+<text x="32" y="845.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">rollback()</text>
+<text x="32" y="861.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">create_schema()</text>
+<text x="32" y="877.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">schema_sql(dialect): str</text>
+<text x="32" y="893.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">ping(): bool</text>
+<rect x="330" y="758" width="200" height="122" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="330" y="758" width="200" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="430.0" y="775.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">BaseRepository</text>
+<text x="338" y="800.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">model: type[ModelT]</text>
+<line x1="330.0" y1="808.0" x2="530.0" y2="808.0" stroke="#111111" stroke-width="1.2"/>
+<text x="338" y="824.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">get(entity_id): ModelT?</text>
+<text x="338" y="840.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">add(entity): ModelT</text>
+<text x="338" y="856.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">delete(entity)</text>
+<text x="338" y="872.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">count(): int</text>
+<rect x="496" y="748" width="72" height="20" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="532" y="762.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">ModelT</text>
+<rect x="616" y="758" width="260" height="143" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="616" y="758" width="260" height="39" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="746.0" y="773.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«dataclass»</text>
+<text x="746.0" y="788.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">TaskCriteria</text>
+<text x="624" y="813.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">text, project_key, number</text>
+<text x="624" y="829.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">assignee_id, unassigned</text>
+<text x="624" y="845.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">label_id, priority</text>
+<text x="624" y="861.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">first_due, last_due</text>
+<text x="624" y="877.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">without_due_date, open_only</text>
+<text x="624" y="893.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">include_archived</text>
+<rect x="24" y="940" width="252" height="114" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="940" width="252" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="150.0" y="957.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">UserRepository</text>
+<text x="32" y="982.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">get_by_email(email): User?</text>
+<text x="32" y="998.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">claim_password_attempt(user, now)</text>
+<text x="32" y="1014.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">lock(user, until)</text>
+<text x="32" y="1030.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">restart_password_attempts(user, now)</text>
+<text x="32" y="1046.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">end_sessions(user)</text>
+<rect x="296" y="940" width="246" height="98" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="296" y="940" width="246" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="419.0" y="957.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">ProjectRepository</text>
+<text x="304" y="982.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">get(project_id): Project?</text>
+<text x="304" y="998.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">get_with_board(project_id)</text>
+<text x="304" y="1014.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">for_member(user, include_archived)</text>
+<text x="304" y="1030.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">lock(project)</text>
+<rect x="562" y="940" width="314" height="114" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="562" y="940" width="314" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="719.0" y="957.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">TaskRepository</text>
+<text x="570" y="982.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">for_board(project, criteria)</text>
+<text x="570" y="998.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">search(member, criteria, limit)</text>
+<text x="570" y="1014.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">assigned_to(user)</text>
+<text x="570" y="1030.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">due_for_reminder(user, due_by)</text>
+<text x="570" y="1046.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">active_counts(project)</text>
+<line x1="150.0" y1="920.0" x2="719.0" y2="920.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="430.0" y1="920.0" x2="430.0" y2="880.0" stroke="#111111" stroke-width="1.2" marker-end="url(#triangle)"/>
+<line x1="150.0" y1="920.0" x2="150.0" y2="940.0" stroke="#111111" stroke-width="1.2"/>
+<text x="156.0" y="934.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#555555">ModelT = User</text>
+<line x1="419.0" y1="920.0" x2="419.0" y2="940.0" stroke="#111111" stroke-width="1.2"/>
+<text x="425.0" y="934.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#555555">ModelT = Project</text>
+<line x1="719.0" y1="920.0" x2="719.0" y2="940.0" stroke="#111111" stroke-width="1.2"/>
+<text x="725.0" y="934.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#555555">ModelT = Task</text>
+<line x1="856.0" y1="940.0" x2="856.0" y2="901.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<polyline points="430.0,618.0 430.0,714.0 746.0,714.0 746.0,758.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="574.6" y="706.6" width="50.7" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="600" y="718.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«create»</text>
+<polygon points="24.0,1074.0 867.0,1074.0 876.0,1083.0 876.0,1128.0 24.0,1128.0" fill="#fffef6" stroke="#111111" stroke-width="1.2"/>
+<polyline points="867.0,1074.0 867.0,1083.0 876.0,1083.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="31" y="1091.2" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">MembershipRepository, StageRepository, LabelRepository, SubtaskRepository, CommentRepository, ActivityLogRepository</text>
+<text x="31" y="1105.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">and NotificationRepository extend BaseRepository too; repositories/__init__.py shares one instance of each.</text>
+<text x="31" y="1118.8" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111">Services write inside transaction(): only the outermost block commits, and an error rolls the whole unit back.</text>
+<rect x="10" y="1162" width="63" height="20" rx="0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="41.5" y="1176.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#111111">models</text>
+<rect x="10" y="1182" width="880" height="58" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<line x1="200.0" y1="1142.0" x2="200.0" y2="1182.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="205" y="1154.6" width="37.3" height="14.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="208" y="1166.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="start" font-weight="normal" fill="#111111" font-style="italic">«use»</text>
+<rect x="24" y="1198" width="45" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="24" y="1198" width="45" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="46.5" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">User</text>
+<rect x="77" y="1198" width="61" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="77" y="1198" width="61" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="107.5" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">Project</text>
+<rect x="146" y="1198" width="93" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="146" y="1198" width="93" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="192.5" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">Membership</text>
+<rect x="247" y="1198" width="52" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="247" y="1198" width="52" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="273.0" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">Stage</text>
+<rect x="307" y="1198" width="50" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="307" y="1198" width="50" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="332.0" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">Label</text>
+<rect x="365" y="1198" width="46" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="365" y="1198" width="46" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="388.0" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">Task</text>
+<rect x="419" y="1198" width="67" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="419" y="1198" width="67" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="452.5" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">Subtask</text>
+<rect x="494" y="1198" width="76" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="494" y="1198" width="76" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="532.0" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">Comment</text>
+<rect x="578" y="1198" width="87" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="578" y="1198" width="87" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="621.5" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">ActivityLog</text>
+<rect x="673" y="1198" width="88" height="26" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="673" y="1198" width="88" height="26" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="717.0" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#111111">Notification</text>
+</svg>

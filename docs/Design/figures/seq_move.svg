@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 654" width="1100" height="654">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="206.0" y="326" width="884.0" height="178" rx="0" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="5,3"/>
+<polygon points="206.0,326.0 326.0,326.0 326.0,338.0 318.0,346.0 206.0,346.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="212.0" y="339.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#111111">alt [stage below WIP limit]</text>
+<rect x="10.0" y="504" width="1080.0" height="116" rx="0" fill="none" stroke="#555555" stroke-width="1.2" stroke-dasharray="5,3"/>
+<polygon points="10.0,504.0 130.0,504.0 130.0,516.0 122.0,524.0 10.0,524.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="16.0" y="517.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="bold" fill="#111111">[limit reached]</text>
+<rect x="2.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="60.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">board.js</text>
+<line x1="60.0" y1="54.0" x2="60.0" y2="638.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="198.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="256.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">api_controller</text>
+<line x1="256.0" y1="54.0" x2="256.0" y2="638.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="394.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="452.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">task_service</text>
+<line x1="452.0" y1="54.0" x2="452.0" y2="638.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="590.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="648.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">permissions</text>
+<line x1="648.0" y1="54.0" x2="648.0" y2="638.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="786.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="844.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">EventBus</text>
+<line x1="844.0" y1="54.0" x2="844.0" y2="638.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="982.0" y="20" width="116" height="34" rx="4" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="1040.0" y="41.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#111111">ActivityLogger</text>
+<line x1="1040.0" y1="54.0" x2="1040.0" y2="638.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="0.0" y="99" width="120" height="22" rx="0" fill="#fffbe8" stroke="#555555" stroke-width="1.2"/>
+<text x="60.0" y="113.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">user drops card</text>
+<polyline points="60.0,136.0 96.0,136.0 96.0,152.0 62.0,152.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="102.0" y="147.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">optimistic DOM move</text>
+<line x1="60.0" y1="178.0" x2="256.0" y2="178.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="158.0" y="173.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">POST /api/tasks/7/move + CSRF</text>
+<line x1="256.0" y1="212.0" x2="452.0" y2="212.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="354.0" y="207.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">move_task(user, task, stage, pos)</text>
+<line x1="452.0" y1="246.0" x2="648.0" y2="246.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="550.0" y="241.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">require(&quot;task:move&quot;)</text>
+<line x1="648.0" y1="280.0" x2="452.0" y2="280.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="550.0" y="275.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">ok (role ≥ member)</text>
+<polyline points="452.0,306.0 488.0,306.0 488.0,322.0 454.0,322.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="494.0" y="317.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">_check_wip(target)</text>
+<polyline points="452.0,346.0 488.0,346.0 488.0,362.0 454.0,362.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="494.0" y="357.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">renumber source &amp; target positions</text>
+<line x1="452.0" y1="388.0" x2="844.0" y2="388.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="648.0" y="383.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">publish(task.moved)</text>
+<line x1="844.0" y1="422.0" x2="1040.0" y2="422.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="942.0" y="417.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">record_activity(event)</text>
+<line x1="452.0" y1="456.0" x2="256.0" y2="456.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="354.0" y="451.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">task (COMMIT)</text>
+<line x1="256.0" y1="490.0" x2="60.0" y2="490.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="158.0" y="485.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">200 {task, stage_counts}</text>
+<line x1="452.0" y1="536.0" x2="256.0" y2="536.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="354.0" y="531.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">WIP error → rollback</text>
+<line x1="256.0" y1="570.0" x2="60.0" y2="570.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#open)"/>
+<text x="158.0" y="565.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#111111">400 {error}</text>
+<polyline points="60.0,596.0 96.0,596.0 96.0,612.0 62.0,612.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<text x="102.0" y="607.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">snap card back + error toast</text>
+</svg>

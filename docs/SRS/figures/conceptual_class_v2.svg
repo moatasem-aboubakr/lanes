@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 496" width="860" height="496">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="composition" viewBox="0 0 20 12" refX="19" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="10" y="32" width="168" height="94.4" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="10" y="32" width="168" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="94.0" y="48.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">ActivityLog</text>
+<text x="18" y="70.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">action</text>
+<text x="18" y="86.1" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">entityType</text>
+<text x="18" y="101.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">summary</text>
+<text x="18" y="117.3" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">createdAt</text>
+<rect x="222" y="30" width="150" height="63.2" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="222" y="30" width="150" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="297.0" y="46.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">Membership</text>
+<text x="230" y="68.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">role</text>
+<text x="230" y="84.1" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">joinedAt</text>
+<rect x="420" y="32" width="178" height="110.0" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="420" y="32" width="178" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="509.0" y="48.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">Project</text>
+<text x="428" y="70.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">name</text>
+<text x="428" y="86.1" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">key</text>
+<text x="428" y="101.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">description</text>
+<text x="428" y="117.3" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">color</text>
+<text x="428" y="133.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">isArchived</text>
+<rect x="682" y="32" width="168" height="63.2" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="682" y="32" width="168" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="766.0" y="48.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">Label</text>
+<text x="690" y="70.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">name</text>
+<text x="690" y="86.1" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">color</text>
+<rect x="10" y="176" width="168" height="172.4" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="10" y="176" width="168" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="94.0" y="192.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">User</text>
+<text x="18" y="214.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">name</text>
+<text x="18" y="230.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">email</text>
+<text x="18" y="245.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">passwordHash</text>
+<text x="18" y="261.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">avatarColor</text>
+<text x="18" y="276.9" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">isAdmin</text>
+<text x="18" y="292.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">isActive</text>
+<text x="18" y="308.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">failedLoginCount</text>
+<text x="18" y="323.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">lockedUntil</text>
+<rect x="11" y="327.0" width="166" height="15.6" rx="0" fill="#fff0a6" stroke="none" stroke-width="0"/>
+<text x="18" y="339.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#111111">mutedNotifications</text>
+<rect x="420" y="196" width="178" height="172.4" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="420" y="196" width="178" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="509.0" y="212.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">Task</text>
+<text x="428" y="234.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">number</text>
+<text x="428" y="250.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">title</text>
+<text x="428" y="265.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">description</text>
+<text x="428" y="281.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">priority</text>
+<text x="428" y="296.9" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">dueDate</text>
+<text x="428" y="312.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">position</text>
+<text x="428" y="328.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">isArchived</text>
+<text x="428" y="343.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">completedAt</text>
+<rect x="421" y="347.0" width="176" height="15.6" rx="0" fill="#fff0a6" stroke="none" stroke-width="0"/>
+<text x="428" y="359.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#111111">estimate</text>
+<rect x="682" y="196" width="168" height="94.4" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="682" y="196" width="168" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="766.0" y="212.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">Stage</text>
+<text x="690" y="234.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">name</text>
+<text x="690" y="250.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">position</text>
+<text x="690" y="265.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">wipLimit</text>
+<text x="690" y="281.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">isDone</text>
+<rect x="10" y="389" width="168" height="94.4" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="10" y="389" width="168" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="94.0" y="405.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">Notification</text>
+<text x="18" y="427.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">kind</text>
+<text x="18" y="443.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">message</text>
+<text x="18" y="458.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">isRead</text>
+<text x="18" y="474.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">createdAt</text>
+<rect x="222" y="409" width="150" height="78.8" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="222" y="409" width="150" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="297.0" y="425.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">Comment</text>
+<text x="230" y="447.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">body</text>
+<text x="230" y="463.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">createdAt</text>
+<rect x="223" y="466.4" width="148" height="15.6" rx="0" fill="#fff0a6" stroke="none" stroke-width="0"/>
+<text x="230" y="478.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#111111">editedAt</text>
+<rect x="420" y="409" width="178" height="78.8" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="420" y="409" width="178" height="24" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="509.0" y="425.9" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#111111">Subtask</text>
+<text x="428" y="447.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">title</text>
+<text x="428" y="463.2" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">isDone</text>
+<text x="428" y="478.8" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">position</text>
+<polyline points="94.0,32.0 94.0,14.0 509.0,14.0 509.0,32.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<rect x="258.5652173913044" y="3.82608695652174" width="82.8695652173913" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="300" y="17.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">belongs to</text>
+<text x="78" y="27.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<text x="518" y="27.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<line x1="94.0" y1="126.4" x2="94.0" y2="176.0" stroke="#111111" stroke-width="1.2"/>
+<rect x="92.87826086956522" y="140.82608695652175" width="98.24347826086955" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="142" y="154.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">performed by</text>
+<text x="78" y="142.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<text x="84" y="168.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<line x1="178.0" y1="226.7" x2="420.0" y2="124.6" stroke="#111111" stroke-width="1.2"/>
+<line x1="297.0" y1="93.2" x2="299.0" y2="175.7" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,4"/>
+<rect x="212.40869565217392" y="193.82608695652175" width="75.18260869565216" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="250" y="207.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">member of</text>
+<text x="199" y="234.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1..*</text>
+<text x="399" y="124.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="598.0" y1="78.9" x2="682.0" y2="71.2" stroke="#111111" stroke-width="1.2" marker-start="url(#composition)"/>
+<rect x="610.0956521739131" y="51.82608695652174" width="59.80869565217391" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="640" y="65.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">defines</text>
+<text x="627" y="91.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="665" y="88.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="598.0" y1="141.1" x2="688.3" y2="196.0" stroke="#111111" stroke-width="1.2" marker-start="url(#composition)"/>
+<rect x="644.7217391304348" y="169.82608695652175" width="90.55652173913043" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="690" y="183.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">has columns</text>
+<text x="629" y="152.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="667" y="202.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1..*</text>
+<line x1="509.0" y1="142.0" x2="509.0" y2="196.0" stroke="#111111" stroke-width="1.2" marker-start="url(#composition)"/>
+<rect x="514.2521739130435" y="158.82608695652175" width="67.49565217391304" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="548" y="172.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">contains</text>
+<text x="499" y="160.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="497" y="186.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="682.0" y1="255.9" x2="598.0" y2="268.7" stroke="#111111" stroke-width="1.2"/>
+<rect x="617.7826086956521" y="242.82608695652175" width="44.43478260869565" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="640" y="256.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">holds</text>
+<text x="671" y="272.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="613" y="280.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="598.0" y1="206.5" x2="728.8" y2="95.2" stroke="#111111" stroke-width="1.2"/>
+<rect x="644.9391304347826" y="117.82608695652173" width="52.121739130434776" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="671" y="131.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">tagged</text>
+<text x="619" y="211.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<text x="723" y="123.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="178.0" y1="266.2" x2="420.0" y2="277.9" stroke="#111111" stroke-width="1.2"/>
+<rect x="253.7217391304348" y="261.82608695652175" width="90.55652173913043" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="299" y="275.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">assigned to</text>
+<text x="195" y="282.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<text x="401" y="292.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="420.0" y1="352.0" x2="347.3" y2="409.0" stroke="#111111" stroke-width="1.2" marker-start="url(#composition)"/>
+<rect x="369.4695652173913" y="369.82608695652175" width="29.060869565217388" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="384" y="383.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">has</text>
+<text x="392" y="361.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="355" y="393.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="509.0" y1="368.4" x2="509.0" y2="409.0" stroke="#111111" stroke-width="1.2" marker-start="url(#composition)"/>
+<rect x="540.408695652174" y="378.82608695652175" width="75.18260869565216" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="578" y="392.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">checklist</text>
+<text x="499" y="384.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="493" y="401.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="254.0" y1="409.0" x2="178.0" y2="339.2" stroke="#111111" stroke-width="1.2"/>
+<rect x="170.56521739130434" y="359.82608695652175" width="82.8695652173913" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="212" y="373.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">written by</text>
+<text x="254" y="397.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<text x="193" y="340.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<line x1="94.0" y1="389.0" x2="94.0" y2="348.4" stroke="#111111" stroke-width="1.2"/>
+<rect x="2.721739130434784" y="357.82608695652175" width="90.55652173913043" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="48" y="371.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">received by</text>
+<text x="108" y="383.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<text x="106" y="362.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<rect x="690" y="462" width="24" height="16" rx="0" fill="#fff0a6" stroke="#111111" stroke-width="0.8"/>
+<text x="722" y="474.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">new in v2.0</text>
+</svg>

@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest==8.4.1
+pytest-cov==6.2.1
+# tests/test_browser.py drives a real browser; then run once: python -m playwright install chromium
+playwright==1.65.3

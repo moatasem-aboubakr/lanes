@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 881 1271" width="881" height="1271">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(23,0)">
+<line x1="47.5" y1="65.0" x2="47.5" y2="1262.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="14.0" y="10" width="67" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="47.5" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">Browser</text>
+<line x1="147.5" y1="65.0" x2="147.5" y2="1262.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="104.0" y="10" width="87" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="147.5" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«library»</text>
+<text x="147.5" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">Flask-Login</text>
+<line x1="260.5" y1="65.0" x2="260.5" y2="1262.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="207.0" y="10" width="107" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="260.5" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«blueprint»</text>
+<text x="260.5" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">auth_controller</text>
+<line x1="376.5" y1="65.0" x2="376.5" y2="1262.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="330.0" y="10" width="93" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="376.5" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«service»</text>
+<text x="376.5" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">auth_service</text>
+<line x1="494.0" y1="65.0" x2="494.0" y2="1262.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="439.0" y="10" width="110" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="494.0" y="26.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«repository»</text>
+<text x="494.0" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">users :</text>
+<text x="494.0" y="56.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">UserRepository</text>
+<line x1="655.5" y1="65.0" x2="655.5" y2="1262.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="565.0" y="10" width="181" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="655.5" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«adapter»</text>
+<text x="655.5" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">:WerkzeugPasswordHasher</text>
+<line x1="803.0" y1="65.0" x2="803.0" y2="1262.0" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="762.0" y="10" width="82" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="803.0" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«model»</text>
+<text x="803.0" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">user : User</text>
+<line x1="47.5" y1="99.0" x2="260.5" y2="99.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="39.0" y="79.1" width="230.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="154.0" y="91.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">POST /login (email, password, remember)</text>
+<line x1="260.5" y1="127.0" x2="376.5" y2="127.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="235.5" y="107.1" width="166.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="318.5" y="119.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">authenticate(email, password)</text>
+<line x1="376.5" y1="155.0" x2="494.0" y2="155.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="378.2" y="135.1" width="114.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="435.25" y="147.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">get_by_email(email)</text>
+<line x1="494.0" y1="183.0" x2="376.5" y2="183.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="395.9" y="163.1" width="78.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="435.25" y="175.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">user, or None</text>
+<line x1="376.5" y1="239.0" x2="655.5" y2="239.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="364.3" y="219.1" width="303.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="516.0" y="231.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">verify(dummy_hash, password): as slow as a real check</text>
+<line x1="376.5" y1="267.0" x2="260.5" y2="267.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="258.2" y="247.1" width="120.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="318.5" y="259.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">raises ValidationError</text>
+<line x1="260.5" y1="295.0" x2="47.5" y2="295.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="20.3" y="275.1" width="267.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="154.0" y="287.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">401: sign-in page, “Incorrect email or password.”</text>
+<line x1="376.5" y1="339.0" x2="494.0" y2="339.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="293.5" y="319.1" width="283.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="435.25" y="331.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">claim_password_attempt(user, now), committed first</text>
+<line x1="494.0" y1="367.0" x2="376.5" y2="367.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="331.2" y="347.1" width="208.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="435.25" y="359.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">attempt number, or None while locked</text>
+<line x1="376.5" y1="395.0" x2="655.5" y2="395.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="410.3" y="375.1" width="211.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="516.0" y="387.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">verify(user.password_hash, password)</text>
+<line x1="655.5" y1="421.0" x2="639.5" y2="421.0" stroke="#111111" stroke-width="1" stroke-dasharray="3,3"/>
+<polygon points="493.5,401.0 630.5,401.0 639.5,410.0 639.5,441.0 493.5,441.0" fill="#fffef6" stroke="#111111" stroke-width="1.2"/>
+<polyline points="630.5,401.0 630.5,410.0 639.5,410.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="500.5" y="418.2" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#111111">adapts werkzeug.security:</text>
+<text x="500.5" y="431.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#111111">check_password_hash()</text>
+<line x1="655.5" y1="469.0" x2="376.5" y2="469.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="477.3" y="449.1" width="77.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="516.0" y="461.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">True or False</text>
+<line x1="376.5" y1="525.0" x2="260.5" y2="525.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="249.2" y="505.1" width="138.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="318.5" y="517.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">raises PermissionDenied</text>
+<line x1="260.5" y1="553.0" x2="47.5" y2="553.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="-4.7" y="533.1" width="317.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="154.0" y="545.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">401: “Too many failed attempts. Try again in N minute(s).”</text>
+<line x1="376.5" y1="625.0" x2="494.0" y2="625.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="318.4" y="605.1" width="233.8" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="435.25" y="617.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">lock(user, now + 5 min) after the 5th failure</text>
+<line x1="376.5" y1="653.0" x2="260.5" y2="653.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="258.2" y="633.1" width="120.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="318.5" y="645.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">raises ValidationError</text>
+<line x1="260.5" y1="681.0" x2="47.5" y2="681.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="56.3" y="661.1" width="195.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="154.0" y="673.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">401: “Incorrect email or password.”</text>
+<line x1="376.5" y1="725.0" x2="494.0" y2="725.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="329.9" y="705.1" width="210.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="435.25" y="717.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">restart_password_attempts(user, now)</text>
+<line x1="376.5" y1="781.0" x2="260.5" y2="781.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="249.2" y="761.1" width="138.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="318.5" y="773.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">raises PermissionDenied</text>
+<line x1="260.5" y1="809.0" x2="47.5" y2="809.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="29.6" y="789.1" width="248.8" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="154.0" y="801.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">401: “This account has been deactivated. …”</text>
+<line x1="376.5" y1="853.0" x2="803.0" y2="853.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="552.1" y="833.1" width="75.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="589.75" y="845.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">touch_login()</text>
+<line x1="376.5" y1="881.0" x2="260.5" y2="881.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="239.5" y="861.1" width="158.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="318.5" y="873.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">user (transaction committed)</text>
+<line x1="260.5" y1="909.0" x2="147.5" y2="909.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="127.0" y="889.1" width="154.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="204.0" y="901.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">login_user(user, remember)</text>
+<line x1="147.5" y1="937.0" x2="803.0" y2="937.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="425.6" y="917.1" width="99.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="475.25" y="929.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">new_session_id()</text>
+<line x1="803.0" y1="965.0" x2="147.5" y2="965.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="365.3" y="945.1" width="219.9" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="475.25" y="957.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">&quot;&lt;id&gt;:&lt;session_version&gt;:&lt;sign-in time&gt;&quot;</text>
+<line x1="260.5" y1="1007.4" x2="47.5" y2="1007.4" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="38.3" y="973.1" width="231.5" height="29.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="154.0" y="985.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">302 to the requested page; session cookie</text>
+<text x="154.0" y="999.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">(and remember-me cookie)</text>
+<line x1="47.5" y1="1063.4" x2="147.5" y2="1063.4" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="11.1" y="1043.5" width="172.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="97.5" y="1055.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">request with the session cookie</text>
+<line x1="147.5" y1="1091.4" x2="376.5" y2="1091.4" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="181.0" y="1071.5" width="162.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="262.0" y="1083.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">user_for_session(session_id)</text>
+<line x1="376.5" y1="1119.4" x2="494.0" y2="1119.4" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="400.2" y="1099.5" width="70.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="435.25" y="1111.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">get(user_id)</text>
+<line x1="494.0" y1="1147.4" x2="376.5" y2="1147.4" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="420.6" y="1127.5" width="29.3" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="435.25" y="1139.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">user</text>
+<polyline points="376.5,1178.6 406.5,1178.6 406.5,1192.6 378.0,1192.6" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="409.5" y="1170.7" width="255.4" height="29.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="412.5" y="1182.6" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">same &lt;id&gt;:&lt;session_version&gt; as user.get_id(),</text>
+<text x="412.5" y="1197.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">signed in less than 14 days ago?</text>
+<line x1="376.5" y1="1228.0" x2="147.5" y2="1228.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="100.6" y="1208.1" width="322.8" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="262.0" y="1220.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">user; None after a sign-out, a new password or deactivation</text>
+<rect x="-14.7" y="195.0" width="700.2" height="112.0" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="-14.7,195.0 36.3,195.0 36.3,208.0 28.3,216.0 -14.7,216.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="-7.699999999999999" y="209.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">break</text>
+<rect x="41.3" y="198.3" width="158.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="44.3" y="210.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[no account uses this e-mail]</text>
+<rect x="-14.7" y="481.0" width="700.2" height="84.0" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="-14.7,481.0 36.3,481.0 36.3,494.0 28.3,502.0 -14.7,502.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="-7.699999999999999" y="495.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">break</text>
+<rect x="41.3" y="484.3" width="175.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="44.3" y="496.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[account locked: no attempt left]</text>
+<rect x="-14.7" y="581.0" width="700.2" height="112.0" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="-14.7,581.0 36.3,581.0 36.3,594.0 28.3,602.0 -14.7,602.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="-7.699999999999999" y="595.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">break</text>
+<rect x="41.3" y="584.3" width="100.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="44.3" y="596.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[wrong password]</text>
+<rect x="-14.7" y="737.0" width="700.2" height="84.0" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="-14.7,737.0 36.3,737.0 36.3,750.0 28.3,758.0 -14.7,758.0" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="-7.699999999999999" y="751.7" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">break</text>
+<rect x="41.3" y="740.3" width="119.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="44.3" y="752.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[account deactivated]</text>
+<rect x="-14.7" y="1019.4" width="847.7" height="220.6" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="-14.7,1019.4 29.3,1019.4 29.3,1032.4 21.3,1040.4 -14.7,1040.4" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="-7.699999999999999" y="1034.1" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">loop</text>
+<rect x="34.3" y="1022.7" width="112.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="37.3" y="1034.6" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[every later request]</text>
+</g>
+</svg>

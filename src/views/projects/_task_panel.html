@@ -1,0 +1,201 @@
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, csrf %}
+{# Task detail drawer, a modal dialog. Rendered server-side when ?task=<id> is present. Every form keeps the
+   board's filters and order (args) in its action, so the board comes back as it was (FR-18, FR-27). Closing
+   it goes back to the task's card (#task-<id>), where app.js puts the focus; app.js also moves the focus into
+   the dialog when it opens and asks before unsaved input is lost (NFR-03). The controls follow the server's
+   rules: can.*, editable_comments and deletable_comments come from the permission checks the actions use
+   (FR-04, FR-06), and
+   panel.full lists the stages whose WIP limit refuses the task (FR-08). The form's fields show panel.fields:
+   the task, or a refused save of it to correct; panel.unsaved lists what a refused save of an older version
+   held. #}
+{% set t = open_task %}
+{% set v = panel.fields %}
+{% set close_url = url_for('projects.board', project_id=project.id, _anchor='task-%d' % t.id, **args) %}
+{% set can_edit = can.task_edit %}
+{% set can_move = can.task_move and not t.is_archived %}
+{% set can_reorder = can_move and f.sort.allows_reorder %}{# places in a column are those of manual order (FR-27) #}
+{% set done, total = t.subtask_progress %}
+{# Mouse and touch close the dialog by its backdrop; the keyboard has the Close button and Esc. #}
+<a class="drawer-backdrop" href="{{ close_url }}" tabindex="-1" aria-hidden="true" data-close-drawer></a>
+<div class="drawer" role="dialog" aria-modal="true" aria-labelledby="task-title" tabindex="-1" data-drawer>
+  <div class="drawer-head">
+    <span class="task-code">{{ t.code }}</span>
+    <span class="tag {% if t.is_done %}ok{% endif %}">{{ t.stage.name }}</span>
+    {% if t.is_archived %}<span class="tag warn">Archived</span>{% endif %}
+    <span class="spacer"></span>
+    <span class="small faint">Created by {{ t.created_by.name }} · {{ t.created_at|timeago }}</span>
+    <a class="icon-btn" href="{{ close_url }}" aria-label="Close" data-close-drawer>{{ icon("x") }}</a>
+  </div>
+
+  <div class="drawer-body">
+    {% if panel.unsaved %}{% set u = panel.unsaved %}
+    <div class="draft-notice" role="note" aria-labelledby="draft-title">
+      <p><b id="draft-title">Your edits were not saved.</b> {{ t.code }} changed while you were editing, so the form
+        shows it as it is now. Here is what you had entered, to apply again where you still want it:</p>
+      <dl>
+        {% if "title" in u %}<dt>Title</dt><dd>{{ u.title }}</dd>{% endif %}
+        {% if "stage_id" in u %}<dt>Stage</dt><dd>{{ stages|selectattr("id", "equalto", u.stage_id)|map(attribute="name")|first or "A stage deleted meanwhile" }}</dd>{% endif %}
+        {% if "priority" in u %}<dt>Priority</dt><dd>{{ u.priority|capitalize }}</dd>{% endif %}
+        {% if "due_date" in u %}<dt>Due date</dt><dd>{{ u.due_date or "None" }}</dd>{% endif %}
+        {% if "estimate" in u %}<dt>Estimate</dt><dd>{{ u.estimate|points if u.estimate else "None" }}</dd>{% endif %}
+        {% if "assignees" in u %}<dt>Assignees</dt><dd>{{ project.members|selectattr("id", "in", u.assignees)|map(attribute="name")|join(", ") or "Nobody" }}</dd>{% endif %}
+        {% if "labels" in u %}<dt>Labels</dt><dd>{{ project.labels|selectattr("id", "in", u.labels)|map(attribute="name")|join(", ") or "None" }}</dd>{% endif %}
+        {% if "description" in u %}<dt>Description</dt><dd><textarea class="textarea" rows="4" readonly aria-label="Your description">{{ u.description }}</textarea></dd>{% endif %}
+      </dl>
+    </div>
+    {% endif %}
+    <form method="post" action="{{ url_for('tasks.update', task_id=t.id, **args) }}" class="stack" id="task-form" {% if panel.refused %}data-unsaved{% endif %}>
+      {{ csrf() }}<input type="hidden" name="version" value="{{ v.version }}">
+      <input class="input title-input" id="task-title" name="title" value="{{ v.title }}" maxlength="140" required aria-label="Title" {% if not can_edit %}disabled{% endif %}>
+      <div class="props">
+        <span class="label">Stage</span>
+        {# A stage at its WIP limit cannot take the task (the server refuses it, as board.js refuses the drop). #}
+        <select class="select sm" name="stage_id" aria-label="Stage" {% if not can_edit %}disabled{% endif %}>
+          {% for s in stages %}<option value="{{ s.id }}" {% if s.id == v.stage_id %}selected{% endif %} {% if s.id in panel.full %}disabled{% endif %}>{{ s.name }}{% if s.wip_limit %} ({{ s.active_tasks|length }}/{{ s.wip_limit }}){% endif %}</option>{% endfor %}
+        </select>
+        {% if can_reorder %}
+        {# Reordering without a mouse (FR-12, NFR-03): the buttons submit the task-order form below. A move passes
+           the neighbouring card the board shows, so a button is off when no card is shown on that side. #}
+        {% set shown = grouped.get(t.stage_id, []) %}
+        {% set card_above = shown|selectattr("position", "lt", t.position)|list|length > 0 %}
+        {% set card_below = shown|selectattr("position", "gt", t.position)|list|length > 0 %}
+        <span class="label" id="task-order-label">Position</span>
+        <div class="row wrap" id="task-order" role="group" aria-labelledby="task-order-label" tabindex="-1">
+          {% for move, text, where, possible in [("top", "Top", "to the top of", card_above), ("up", "Up", "up in", card_above),
+                                                 ("down", "Down", "down in", card_below), ("bottom", "Bottom", "to the bottom of", card_below)] %}
+          <button class="btn sm" type="submit" form="task-order-form" name="move" value="{{ move }}"
+                  aria-label="Move {{ t.code }} {{ where }} {{ t.stage.name }}" {% if not possible %}disabled{% endif %}>{{ icon(move, "sm") }} {{ text }}</button>
+          {% endfor %}
+        </div>
+        {% elif can_move %}
+        <span class="label">Position</span>
+        <span class="small faint">Sorted by {{ f.sort.label|lower }} — switch to Manual order to reorder cards.</span>
+        {% endif %}
+        <span class="label">Priority</span>
+        <select class="select sm" name="priority" aria-label="Priority" {% if not can_edit %}disabled{% endif %}>
+          {% for p in priorities %}<option value="{{ p }}" {% if p == v.priority %}selected{% endif %}>{{ p|capitalize }}</option>{% endfor %}
+        </select>
+        <span class="label">Estimate</span>
+        <select class="select sm" name="estimate" aria-label="Estimate" {% if not can_edit %}disabled{% endif %}>
+          <option value="">No estimate</option>
+          {% for points in estimates %}<option value="{{ points }}" {% if points == v.estimate %}selected{% endif %}>{{ points|points }}</option>{% endfor %}
+        </select>
+        <span class="label">Due date</span>
+        <div class="row">
+          <input class="input sm" type="date" name="due_date" value="{{ v.due_date }}" aria-label="Due date" {% if not can_edit %}disabled{% endif %} style="max-width: 180px">
+          {% if t.due_status == "overdue" %}<span class="tag danger">Overdue</span>{% elif t.due_status == "soon" %}<span class="tag warn">Due soon</span>{% endif %}
+        </div>
+        <span class="label">Assignees</span>
+        <div class="chips">
+          {% for m in project.members %}
+          <label class="chip-toggle"><input type="checkbox" name="assignees" value="{{ m.id }}" {% if m.id in v.assignees %}checked{% endif %} {% if not can_edit %}disabled{% endif %}>
+            <span>{{ avatar(m) }} {{ m.first_name }}</span></label>
+          {% endfor %}
+        </div>
+        <span class="label">Labels</span>
+        <div class="chips">
+          {% for l in project.labels %}
+          <label class="chip-toggle"><input type="checkbox" name="labels" value="{{ l.id }}" {% if l.id in v.labels %}checked{% endif %} {% if not can_edit %}disabled{% endif %}>
+            <span><i class="dot" style="background: {{ l.color }}"></i>{{ l.name }}</span></label>
+          {% else %}<span class="small faint">No labels — add them in Settings.</span>{% endfor %}
+        </div>
+      </div>
+      <div class="field">
+        <label for="description">Description</label>
+        <textarea class="textarea" id="description" name="description" rows="5" maxlength="5000" {% if can_edit %}placeholder="Add details, links or acceptance criteria…"{% else %}disabled{% endif %}>{{ v.description }}</textarea>
+      </div>
+      {% if can_edit %}<div class="row"><button class="btn primary" type="submit">Save changes</button><span class="small faint">Ctrl + Enter</span></div>{% endif %}
+    </form>
+    {% if can_reorder %}<form method="post" action="{{ url_for('tasks.reorder', task_id=t.id, **args) }}" id="task-order-form" hidden>{{ csrf() }}</form>{% endif %}
+
+    <section class="stack-sm" id="checklist" tabindex="-1">
+      <div class="section-title" style="margin: 0">{{ icon("list", "sm") }} Checklist {% if total %}<span class="faint">{{ done }}/{{ total }}</span>{% endif %}</div>
+      {% if total %}<div class="progress {% if done == total %}ok{% endif %}"><i style="width: {{ (done * 100 / total)|round|int }}%"></i></div>{% endif %}
+      <ul class="checklist">
+        {% for s in t.subtasks %}
+        <li class="{% if s.is_done %}done{% endif %}">
+          <form method="post" action="{{ url_for('tasks.toggle_subtask', task_id=t.id, subtask_id=s.id, **args) }}" class="inline-form">{{ csrf() }}
+            <button class="checkbox-btn {% if s.is_done %}on{% endif %}" type="submit" aria-label="Toggle {{ s.title }}" {% if not can_edit %}disabled{% endif %}>{% if s.is_done %}{{ icon("check", "xs") }}{% endif %}</button>
+          </form>
+          <span>{{ s.title }}</span><span class="spacer"></span>
+          {% if can_edit %}
+          <form method="post" action="{{ url_for('tasks.delete_subtask', task_id=t.id, subtask_id=s.id, **args) }}" class="inline-form hover-actions"
+                data-confirm="Delete the checklist item “{{ s.title }}”?">{{ csrf() }}
+            <button class="btn ghost sm" type="submit" aria-label="Delete {{ s.title }}">{{ icon("x", "xs") }}</button></form>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+      {% if can_edit %}
+      <form method="post" action="{{ url_for('tasks.add_subtask', task_id=t.id, **args) }}" class="row">{{ csrf() }}
+        <input class="input sm" name="title" placeholder="Add an item" maxlength="140" required aria-label="New checklist item">
+        <button class="btn sm" type="submit">Add</button>
+      </form>
+      {% endif %}
+    </section>
+
+    <section class="stack" id="comments" tabindex="-1">
+      <div class="section-title" style="margin: 0">{{ icon("message", "sm") }} Comments <span class="faint">{{ t.comments|length }}</span></div>
+      {# The author and time share a line with the author's Edit control and the Delete control. Edit opens a form
+         in the place of the text (FR-25): a <details>, so it works without JavaScript, where Save comes back to
+         the comment and Cancel loads the panel again (a link to this page with a #fragment would only scroll).
+         app.js puts the focus into the form, and Esc or Cancel close it in place with the text as it was. #}
+      {% for c in t.comments %}
+      <div class="comment" id="comment-{{ c.id }}" tabindex="-1">
+        {{ avatar(c.author, "md") }}
+        <div class="comment-main">
+          <div class="row small comment-head"><b style="font-weight: 500">{{ c.author.name }}</b>
+            <span class="faint">{{ c.created_at|timeago }}{% if c.edited_at %} · <span title="Edited {{ c.edited_at|timeago }}">edited</span>{% endif %}</span></div>
+          {% if c.id in editable_comments %}
+          <details class="comment-edit">
+            <summary class="btn ghost sm">{{ icon("pencil", "xs") }}<span class="sr-only">Edit comment</span></summary>
+            <form method="post" action="{{ url_for('tasks.edit_comment', task_id=t.id, comment_id=c.id, **args) }}" class="stack-sm">{{ csrf() }}
+              <textarea class="textarea" name="body" rows="3" maxlength="2000" required aria-label="Comment text">{{ c.body }}</textarea>
+              <div class="row"><button class="btn primary sm" type="submit">Save</button>
+                <a class="btn ghost sm" href="{{ url_for('projects.board', project_id=project.id, task=t.id, **args) }}" data-cancel-edit>Cancel</a>
+                <span class="small faint">Ctrl + Enter</span></div>
+            </form>
+          </details>
+          {% endif %}
+          {% if c.id in deletable_comments %}
+          <form method="post" action="{{ url_for('tasks.delete_comment', task_id=t.id, comment_id=c.id, **args) }}" class="inline-form hover-actions" data-confirm="Delete this comment?">{{ csrf() }}
+            <button class="btn ghost sm" type="submit">{{ icon("trash", "xs") }}<span class="sr-only">Delete comment</span></button></form>
+          {% endif %}
+          <div class="comment-body">{{ c.body|mentions(project) }}</div>
+        </div>
+      </div>
+      {% endfor %}
+      {% if can.task_comment %}
+      <form method="post" action="{{ url_for('tasks.add_comment', task_id=t.id, **args) }}" class="stack-sm">{{ csrf() }}
+        <textarea class="textarea" name="body" rows="2" maxlength="2000" required placeholder="Write a comment. Use @name to mention a teammate." aria-label="Comment"></textarea>
+        <div><button class="btn sm" type="submit">Comment</button></div>
+      </form>
+      {% endif %}
+    </section>
+
+    {% if can_edit or can.task_create %}
+    <section class="row wrap" style="border-top: 1px solid var(--line); padding-top: 16px">
+      {% if can_edit %}
+      <form method="post" action="{{ url_for('tasks.archive', task_id=t.id, **args) }}" class="inline-form">{{ csrf() }}
+        <input type="hidden" name="archived" value="{{ '0' if t.is_archived else '1' }}">
+        <button class="btn sm" type="submit">{{ icon("archive", "sm") }} {{ "Restore" if t.is_archived else "Archive" }}</button>
+      </form>
+      {% endif %}
+      {% if can.task_create %}
+      {# The copy goes to the end of the task's stage, which refuses it at its WIP limit (FR-08, FR-24). #}
+      {% set stage_full = t.stage.is_at_limit %}
+      <form method="post" action="{{ url_for('tasks.duplicate', task_id=t.id, **args) }}" class="inline-form">{{ csrf() }}
+        <button class="btn sm" type="submit" {% if stage_full %}disabled aria-describedby="duplicate-note"{% endif %}>{{ icon("copy", "sm") }} Duplicate</button>
+      </form>
+      {% if stage_full %}<span class="small faint" id="duplicate-note">“{{ t.stage.name }}” has reached its WIP limit.</span>{% endif %}
+      {% endif %}
+      <span class="spacer"></span>
+      {% if can_edit and (t.created_by_id == current_user.id or can.task_delete_any) %}
+      <form method="post" action="{{ url_for('tasks.delete', task_id=t.id, **args) }}" class="inline-form" data-confirm="Delete {{ t.code }} permanently? This cannot be undone.">{{ csrf() }}
+        <button class="btn sm danger" type="submit">{{ icon("trash", "sm") }} Delete</button>
+      </form>
+      {% endif %}
+    </section>
+    {% endif %}
+  </div>
+</div>

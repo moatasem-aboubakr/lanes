@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}Profile{% endblock %}
+{% block content %}
+<div class="page narrow">
+  <div class="page-head"><div class="row" style="gap: 14px">{{ avatar(current_user, "lg") }}<div><h1>{{ current_user.name }}</h1><p>{{ current_user.email }}{% if current_user.is_admin %} · Administrator{% endif %}</p></div></div></div>
+  <div class="stack" style="gap: 24px">
+    <form method="post" action="{{ url_for('profile.update') }}" class="card">{{ csrf() }}
+      <div class="card-head"><h2>Profile</h2></div>
+      <div class="card-body stack">
+        <div class="field"><label for="name">Full name</label><input class="input" id="name" name="name" value="{{ current_user.name }}" maxlength="80" required></div>
+        <div class="field"><span class="label">Avatar color</span>
+          <div class="swatches">{% for c in colors %}<label class="swatch"><input type="radio" name="avatar_color" value="{{ c }}" {% if c == current_user.avatar_color %}checked{% endif %} aria-label="Color {{ c }}"><span style="background: {{ c }}"></span></label>{% endfor %}</div></div>
+      </div>
+      <div class="card-foot"><span class="spacer"></span><button class="btn primary sm" type="submit">Save profile</button></div>
+    </form>
+    {# FR-26: a ticked box is a kind the user receives; the form posts those, and the others are muted. #}
+    <form method="post" action="{{ url_for('profile.notifications') }}" class="card" id="notifications">{{ csrf() }}
+      <div class="card-head"><h2>Notifications</h2></div>
+      <div class="card-body stack-sm">
+        <p class="muted">Choose which notifications reach your Inbox. Project activity logs are not affected.</p>
+        <fieldset class="check-list">
+          <legend class="sr-only">Notifications you receive</legend>
+          {% for kind, label in notification_kinds.items() %}
+          <label class="check"><input type="checkbox" name="receive" value="{{ kind }}" {% if current_user.wants_notification(kind) %}checked{% endif %}> {{ label }}</label>
+          {% endfor %}
+        </fieldset>
+      </div>
+      <div class="card-foot"><span class="spacer"></span><button class="btn primary sm" type="submit">Save notifications</button></div>
+    </form>
+    <form method="post" action="{{ url_for('profile.password') }}" class="card">{{ csrf() }}
+      <div class="card-head"><h2>Password</h2></div>
+      <div class="card-body stack">
+        <div class="field"><label for="current">Current password</label><input class="input" id="current" name="current" type="password" autocomplete="current-password" required></div>
+        <div class="form-grid">
+          <div class="field"><label for="new">New password</label><input class="input" id="new" name="new" type="password" autocomplete="new-password" minlength="8" required></div>
+          <div class="field"><label for="confirm">Confirm new password</label><input class="input" id="confirm" name="confirm" type="password" autocomplete="new-password" required></div>
+        </div>
+        <span class="hint small muted">At least 8 characters, with a letter and a number.</span>
+      </div>
+      <div class="card-foot"><span class="spacer"></span><button class="btn sm" type="submit">{{ icon("lock", "sm") }} Change password</button></div>
+    </form>
+  </div>
+</div>
+{% endblock %}

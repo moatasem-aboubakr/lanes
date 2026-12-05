@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon %}
+{% block title %}{{ code }}{% endblock %}
+{% block content %}
+<div class="error-page">
+  <div style="max-width: 420px">
+    <div class="code">Error {{ code }}</div>
+    <h1>{% if code == 404 %}Not found{% elif code == 403 %}You don't have access{% elif code == 500 %}Something went wrong{% else %}Request failed{% endif %}</h1>
+    <p class="muted" style="margin: 10px 0 24px">{{ message }}</p>
+    <a class="btn" href="{{ url_for('dashboard.index') }}">{{ icon("left", "sm") }} Back to Lanes</a>
+  </div>
+</div>
+{% endblock %}

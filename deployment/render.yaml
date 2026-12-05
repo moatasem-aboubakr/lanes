@@ -1,0 +1,27 @@
+# Render.com blueprint: create a Blueprint from the repository and point it at deployment/render.yaml (or copy
+# this file to the repository root). Render builds the Docker image, creates the PostgreSQL database, generates
+# SECRET_KEY and serves the app over HTTPS; Gunicorn creates the tables on every start (see gunicorn.conf.py).
+services:
+  - type: web
+    name: lanes
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deployment/Dockerfile
+    dockerContext: .
+    healthCheckPath: /healthz
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: lanes-db
+          property: connectionString
+      - key: WEB_CONCURRENCY
+        value: "2"   # the free instance has 512 MB of memory
+
+databases:
+  - name: lanes-db
+    plan: free
+    postgresMajorVersion: "16"   # the version CI tests against

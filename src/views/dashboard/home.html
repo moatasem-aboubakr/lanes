@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<div class="page">
+  <div class="page-head">
+    <div>
+      <div class="eyebrow">{{ today.strftime("%A, %B") }} {{ today.day }}</div>
+      <h1 style="margin-top: 6px">Hello, {{ current_user.first_name }}</h1>
+    </div>
+    <a class="btn primary" href="{{ url_for('projects.new') }}">{{ icon("plus", "sm") }} New project</a>
+  </div>
+
+  {% if cards %}
+  <div class="summary" aria-label="Your work at a glance">
+    <div class="metric"><b>{{ open_count }}</b><span>open tasks assigned to you</span></div>
+    <div class="metric {% if overdue_count %}alert{% endif %}"><b>{{ overdue_count }}</b><span>overdue</span></div>
+    <div class="metric {% if soon_count %}soon{% endif %}"><b>{{ soon_count }}</b><span>due in the next 2 days</span></div>
+    <div class="metric"><b>{{ cards|length }}</b><span>active project{{ "" if cards|length == 1 else "s" }}</span></div>
+  </div>
+  {% endif %}
+
+  <div class="grid-2">
+    <div class="stack" style="gap: 32px">
+      <section>
+        <div class="section-title"><h2>Projects</h2></div>
+        {% if cards %}
+        <div class="grid-cards">
+          {% for c in cards %}{% set p = c.project %}{% set s = c.stats %}
+          <a class="pcard" href="{{ url_for('projects.board', project_id=p.id) }}" style="--c: {{ p.color }}">
+            <div class="pcard-band"><span class="key">{{ p.key }}</span><span class="pct">{{ s.completion }}% done</span></div>
+            <div class="pcard-body">
+              <h3>{{ p.name }}</h3>
+              <p class="desc">{{ p.description or "No description yet." }}</p>
+              <div class="progress {% if s.total and s.completion == 100 %}ok{% endif %}"><i style="width: {{ s.completion }}%"></i></div>
+              <div class="pcard-meta">
+                <span class="mono">{{ s.open }} open</span>
+                {% if s.overdue %}<span class="tag danger">{{ s.overdue }} overdue</span>{% endif %}
+                {{ avatars(p.members, 4) }}
+              </div>
+            </div>
+          </a>
+          {% endfor %}
+        </div>
+        {% else %}
+        <div class="onboard">
+          <div>
+            <h2>Start your first project</h2>
+            <ol>
+              <li>Create a project. It comes with To Do, In Progress and Done stages.</li>
+              <li>Add teammates by the e-mail they signed up with.</li>
+              <li>Add tasks, assign them and move them across the board.</li>
+            </ol>
+          </div>
+          <a class="btn primary" href="{{ url_for('projects.new') }}">{{ icon("plus", "sm") }} Create project</a>
+        </div>
+        {% endif %}
+        {% if archived %}
+        <details style="margin-top: 14px">
+          <summary class="small muted" style="cursor: pointer">{{ archived|length }} archived project{{ "" if archived|length == 1 else "s" }}</summary>
+          <div class="card" style="margin-top: 8px">
+            <ul class="list">
+              {% for p in archived %}
+              <li><span class="swatch-dot" style="--c: {{ p.color }}"></span>
+                <a href="{{ url_for('projects.board', project_id=p.id) }}">{{ p.name }}</a>
+                <span class="spacer"></span>
+                {% if p.id in restorable %}<a class="link small" href="{{ url_for('projects.settings', project_id=p.id) }}#danger">Restore</a>
+                {% else %}<span class="small faint">Read-only</span>{% endif %}</li>
+              {% endfor %}
+            </ul>
+          </div>
+        </details>
+        {% endif %}
+      </section>
+    </div>
+
+    <aside class="stack" style="gap: 28px">
+      <section>
+        <div class="section-title"><h2>To do</h2><span class="spacer"></span><a class="link small" href="{{ url_for('dashboard.my_tasks') }}">All my tasks</a></div>
+        <div class="card">
+          {% for task in focus %}{{ task_row(task) }}{% else %}
+          <div class="empty small">Nothing assigned to you is overdue or due in the next two days.</div>
+          {% endfor %}
+        </div>
+      </section>
+      <section>
+        <div class="section-title"><h2>Recent activity</h2></div>
+        <div class="card">
+          <ul class="timeline">
+            {% for a in activity %}
+            <li>
+              {{ avatar(a.actor) }}
+              <div class="what small"><b style="font-weight: 600">{{ a.actor.name }}</b> {{ a.summary }}
+                <div class="faint">{{ a.project.name }}</div></div>
+              <span class="when">{{ a.created_at|timeago }}</span>
+            </li>
+            {% else %}<li style="display: block" class="empty small">Changes in your projects will show up here.</li>{% endfor %}
+          </ul>
+        </div>
+      </section>
+    </aside>
+  </div>
+</div>
+{% endblock %}

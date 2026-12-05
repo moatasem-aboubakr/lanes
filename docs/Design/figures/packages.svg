@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="30" y="32" width="110" height="18" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="85" y="44.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#111111">controllers</text>
+<rect x="30" y="50" width="250" height="140" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="42" y="71.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">auth_controller</text>
+<text x="42" y="87.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">dashboard_controller</text>
+<text x="42" y="103.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">project_controller</text>
+<text x="42" y="119.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">task_controller</text>
+<text x="42" y="135.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">api_controller</text>
+<text x="42" y="151.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">profile_controller</text>
+<text x="42" y="167.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">admin_controller</text>
+<rect x="30" y="232" width="110" height="18" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="85" y="244.8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#111111">views</text>
+<rect x="30" y="250" width="250" height="140" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="42" y="271.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">base.html, partials/_ui.html</text>
+<text x="42" y="287.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">auth/*  dashboard/*</text>
+<text x="42" y="303.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">projects/board.html</text>
+<text x="42" y="319.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">projects/_task_panel.html</text>
+<text x="42" y="335.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">projects/settings|activity|insights</text>
+<text x="42" y="351.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">profile/*  admin/*  errors/*</text>
+<rect x="340" y="32" width="110" height="18" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="395" y="44.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#111111">services</text>
+<rect x="340" y="50" width="250" height="156" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="352" y="71.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">auth_service</text>
+<text x="352" y="87.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">project_service</text>
+<text x="352" y="103.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">stage_service</text>
+<text x="352" y="119.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">task_service</text>
+<text x="352" y="135.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">activity_service (observers)</text>
+<text x="352" y="151.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">analytics_service</text>
+<text x="352" y="167.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">admin_service</text>
+<text x="352" y="183.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">permissions · events · errors</text>
+<rect x="650" y="32" width="110" height="18" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="705" y="44.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#111111">models</text>
+<rect x="650" y="50" width="220" height="140" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="662" y="71.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">User</text>
+<text x="662" y="87.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Project, Membership, Role</text>
+<text x="662" y="103.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Stage, Label</text>
+<text x="662" y="119.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">Task, Subtask, Comment, Priority</text>
+<text x="662" y="135.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">ActivityLog, Notification</text>
+<text x="662" y="151.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">base (TimestampMixin)</text>
+<rect x="340" y="252" width="110" height="18" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="395" y="264.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#111111">static</text>
+<rect x="340" y="270" width="250" height="100" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="352" y="291.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">css/app.css</text>
+<text x="352" y="307.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">js/app.js</text>
+<text x="352" y="323.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">js/board.js</text>
+<text x="352" y="339.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">favicon.svg</text>
+<rect x="650" y="252" width="110" height="18" rx="0" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="705" y="264.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#111111">app (root)</text>
+<rect x="650" y="270" width="220" height="100" rx="0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="662" y="291.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">__init__.py (create_app)</text>
+<text x="662" y="307.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">config.py</text>
+<text x="662" y="323.7" font-family="Arial, Helvetica, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#111111">extensions.py</text>
+<line x1="280.0" y1="114.2" x2="340.0" y2="115.8" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="290.0" y="100.0" width="40.0" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="310.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«use»</text>
+<line x1="155.0" y1="190.0" x2="155.0" y2="232.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="124.8" y="196.0" width="60.4" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="155.0" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«render»</text>
+<line x1="590.0" y1="115.6" x2="650.0" y2="114.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="600.0" y="99.79661016949153" width="40.0" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="620.0" y="111.8" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«use»</text>
+<line x1="280.0" y1="311.0" x2="340.0" y2="311.0" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="286.6" y="296.0" width="46.8" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="310.0" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«link»</text>
+<polyline points="760.0,252.0 760.0,225.0 155.0,225.0 155.0,190.0" fill="none" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="118.0" y="210" width="74.0" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="155" y="222.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«register»</text>
+</svg>

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, csrf, board_sketch %}
+{% block title %}Create account{% endblock %}
+{% block content %}
+<div class="public">
+  <section class="public-main">
+    <div class="top">
+      <a class="wordmark" href="{{ url_for('dashboard.index') }}"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Lanes</a>
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch light or dark theme">
+        <span class="ic-moon">{{ icon("moon") }}</span><span class="ic-sun">{{ icon("sun") }}</span></button>
+    </div>
+    <div class="public-body" style="max-width: 400px">
+      <h1 style="font-size: 30px">Create your account</h1>
+      <p class="lede" style="font-size: 14.5px">Teammates add you to their projects using this e-mail address.</p>
+      <form method="post" class="auth-form" novalidate>
+        {{ csrf() }}
+        <div class="field">
+          <label for="name">Full name</label>
+          <input class="input" id="name" name="name" autocomplete="name" value="{{ form.name }}" required minlength="2" maxlength="80" autofocus>
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input class="input" id="email" name="email" type="email" autocomplete="email" value="{{ form.email }}" required>
+        </div>
+        <div class="form-grid">
+          <div class="field">
+            <label for="password">Password</label>
+            <input class="input" id="password" name="password" type="password" autocomplete="new-password" required minlength="8">
+          </div>
+          <div class="field">
+            <label for="confirm">Repeat password</label>
+            <input class="input" id="confirm" name="confirm" type="password" autocomplete="new-password" required>
+          </div>
+        </div>
+        <p class="hint">At least 8 characters, including a letter and a number.</p>
+        <button class="btn primary block" type="submit">Create account</button>
+        <p class="switch">Already registered? <a class="link" href="{{ url_for('auth.login') }}">Sign in</a></p>
+      </form>
+    </div>
+  </section>
+  <aside class="public-art">{{ board_sketch() }}</aside>
+</div>
+{% endblock %}

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" width="760" height="760">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<circle cx="300" cy="30" r="10" fill="#111111" stroke="#111111" stroke-width="1.2"/>
+<rect x="170" y="60" width="260" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="300.0" y="84.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">Admin enters email and role</text>
+<polygon points="300.0,126.0 314.0,140.0 300.0,154.0 286.0,140.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="520" y="120" width="220" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="630.0" y="144.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">Show 403 / 404 page</text>
+<polygon points="300.0,196.0 314.0,210.0 300.0,224.0 286.0,210.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="520" y="190" width="220" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="630.0" y="214.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">Flash &quot;ask them to sign up&quot;</text>
+<polygon points="300.0,266.0 314.0,280.0 300.0,294.0 286.0,280.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="520" y="260" width="220" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="630.0" y="284.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">Flash &quot;already a member&quot;</text>
+<rect x="170" y="330" width="260" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="300.0" y="354.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">Create Membership(role)</text>
+<rect x="170" y="390" width="260" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="300.0" y="414.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">publish(member.added)</text>
+<rect x="140" y="455" width="320" height="6" rx="0" fill="#111" stroke="#111111" stroke-width="1.2"/>
+<rect x="20" y="490" width="240" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="140.0" y="514.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">ActivityLogger: write log row</text>
+<rect x="340" y="490" width="240" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="460.0" y="514.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">Notifier: notify new member</text>
+<rect x="140" y="560" width="320" height="6" rx="0" fill="#111" stroke="#111111" stroke-width="1.2"/>
+<rect x="170" y="590" width="260" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="300.0" y="614.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">COMMIT transaction</text>
+<rect x="170" y="650" width="260" height="40" rx="18" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="300.0" y="674.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">Redirect to Settings › Members</text>
+<circle cx="300" cy="725" r="12" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<circle cx="300" cy="725" r="7" fill="#111111" stroke="#111111" stroke-width="1.2"/>
+<line x1="300.0" y1="40.0" x2="300.0" y2="60.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="300.0" y1="100.0" x2="300.0" y2="126.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="314.0" y1="140.0" x2="520.0" y2="140.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="352.8" y="125.0" width="128.39999999999998" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="417.0" y="137.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">[no member:manage]</text>
+<line x1="300.0" y1="154.0" x2="300.0" y2="196.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="266.4" y="170.0" width="67.19999999999999" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="300.0" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">[allowed]</text>
+<line x1="314.0" y1="210.0" x2="520.0" y2="210.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="373.2" y="195.0" width="87.6" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="417.0" y="207.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">[no account]</text>
+<line x1="300.0" y1="224.0" x2="300.0" y2="266.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="242.6" y="240.0" width="114.8" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="300.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">[account exists]</text>
+<line x1="314.0" y1="280.0" x2="520.0" y2="280.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="359.6" y="265.0" width="114.8" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="417.0" y="277.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">[already member]</text>
+<line x1="300.0" y1="294.0" x2="300.0" y2="330.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="256.2" y="307.0" width="87.6" height="16" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="300.0" y="319.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#111111">[new member]</text>
+<line x1="300.0" y1="370.0" x2="300.0" y2="390.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="300.0" y1="430.0" x2="300.0" y2="455.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="140.0" y1="461.0" x2="140.0" y2="490.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="460.0" y1="461.0" x2="460.0" y2="490.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="140.0" y1="530.0" x2="140.0" y2="560.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="460.0" y1="530.0" x2="460.0" y2="560.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="300.0" y1="566.0" x2="300.0" y2="590.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="300.0" y1="630.0" x2="300.0" y2="650.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<line x1="300.0" y1="690.0" x2="300.0" y2="713.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<polyline points="740.0,140.0 750.0,140.0 750.0,725.0 312.0,725.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<polyline points="740.0,210.0 750.0,210.0 750.0,725.0 312.0,725.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<polyline points="740.0,280.0 750.0,280.0 750.0,725.0 312.0,725.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+</svg>

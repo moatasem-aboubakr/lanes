@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 863 741" width="863" height="741">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g transform="translate(68,0)">
+<line x1="47.5" y1="65.0" x2="47.5" y2="732.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="14.0" y="10" width="67" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="47.5" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">Browser</text>
+<line x1="158.5" y1="65.0" x2="158.5" y2="732.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="97.0" y="10" width="123" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="158.5" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«blueprint»</text>
+<text x="158.5" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">project_controller</text>
+<line x1="276.0" y1="65.0" x2="276.0" y2="732.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="236.0" y="10" width="80" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="276.0" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«context»</text>
+<text x="276.0" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">:TaskFilter</text>
+<line x1="382.5" y1="65.0" x2="382.5" y2="732.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="332.0" y="10" width="101" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="382.5" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«registry»</text>
+<text x="382.5" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">board_sorting</text>
+<line x1="495.0" y1="65.0" x2="495.0" y2="732.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="449.0" y="10" width="92" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="495.0" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«service»</text>
+<text x="495.0" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">task_service</text>
+<line x1="612.0" y1="65.0" x2="612.0" y2="732.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="557.0" y="10" width="110" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="612.0" y="26.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«repository»</text>
+<text x="612.0" y="41.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">tasks :</text>
+<text x="612.0" y="56.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">TaskRepository</text>
+<line x1="732.0" y1="65.0" x2="732.0" y2="732.2" stroke="#555555" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="683.0" y="10" width="98" height="55" rx="3" fill="#f6f6f7" stroke="#111111" stroke-width="1.2"/>
+<text x="732.0" y="33.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555555">«strategy»</text>
+<text x="732.0" y="49.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111111">:PriorityOrder</text>
+<line x1="47.5" y1="99.0" x2="158.5" y2="99.0" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="23.5" y="79.1" width="159.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="103.0" y="91.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">GET /projects/3?sort=priority</text>
+<polyline points="158.5,123.0 188.5,123.0 188.5,137.0 160.0,137.0" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="191.5" y="122.3" width="252.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="194.5" y="134.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">board(3): loads the project, calls board_page()</text>
+<line x1="158.5" y1="165.2" x2="276.0" y2="165.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="113.6" y="145.3" width="207.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="217.25" y="157.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">TaskFilter(request.args, current_user)</text>
+<line x1="276.0" y1="193.2" x2="382.5" y2="193.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="253.6" y="173.3" width="151.2" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="329.25" y="185.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">get_sort_strategy(&quot;priority&quot;)</text>
+<line x1="382.5" y1="221.2" x2="276.0" y2="221.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="242.6" y="201.3" width="173.2" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="329.25" y="213.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">SORT_STRATEGIES[&quot;priority&quot;]</text>
+<line x1="382.5" y1="247.2" x2="398.5" y2="247.2" stroke="#111111" stroke-width="1" stroke-dasharray="3,3"/>
+<polygon points="398.5,227.2 569.5,227.2 578.5,236.2 578.5,267.2 398.5,267.2" fill="#fffef6" stroke="#111111" stroke-width="1.2"/>
+<polyline points="569.5,227.2 569.5,236.2 578.5,236.2" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="405.5" y="244.4" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#111111">an unknown key gives</text>
+<text x="405.5" y="257.6" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#111111">DEFAULT_SORT (ManualOrder)</text>
+<line x1="276.0" y1="295.2" x2="158.5" y2="295.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="188.6" y="275.3" width="57.3" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="217.25" y="287.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">task_filter</text>
+<line x1="158.5" y1="323.2" x2="495.0" y2="323.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="240.1" y="303.3" width="173.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="326.75" y="315.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">board_tasks(project, task_filter)</text>
+<line x1="495.0" y1="351.2" x2="276.0" y2="351.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="360.5" y="331.3" width="50.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="385.5" y="343.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">criteria()</text>
+<line x1="276.0" y1="379.2" x2="495.0" y2="379.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="350.2" y="359.3" width="70.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="385.5" y="371.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">TaskCriteria</text>
+<line x1="495.0" y1="407.2" x2="612.0" y2="407.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="481.5" y="387.3" width="144.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="553.5" y="399.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">for_board(project, criteria)</text>
+<line x1="612.0" y1="435.2" x2="495.0" y2="435.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="458.8" y="415.3" width="189.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="553.5" y="427.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">tasks in manual order (position, id)</text>
+<line x1="495.0" y1="491.2" x2="732.0" y2="491.2" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="543.5" y="471.3" width="140.0" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="613.5" y="483.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">task_filter.sort.sort(tasks)</text>
+<line x1="732.0" y1="519.2" x2="495.0" y2="519.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="507.1" y="499.3" width="212.8" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="613.5" y="511.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">by priority, then due date, then position</text>
+<line x1="495.0" y1="563.2" x2="158.5" y2="563.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="276.4" y="543.3" width="100.7" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="326.75" y="555.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">{stage_id: [tasks]}</text>
+<polyline points="158.5,594.4 188.5,594.4 188.5,608.4 160.0,608.4" fill="none" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="191.5" y="586.5" width="279.6" height="29.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="194.5" y="598.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">render_template(&quot;projects/board.html&quot;, f=task_filter,</text>
+<text x="194.5" y="612.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">sort_orders=SORT_STRATEGIES.values(), …)</text>
+<line x1="158.5" y1="643.8" x2="276.0" y2="643.8" stroke="#111111" stroke-width="1.2" marker-end="url(#filled)"/>
+<rect x="110.6" y="623.9" width="213.4" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="217.25" y="635.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">f.sort.allows_reorder (read by the view)</text>
+<line x1="276.0" y1="671.8" x2="158.5" y2="671.8" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="105.2" y="651.9" width="224.1" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="217.25" y="663.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">False: only ManualOrder allows dragging</text>
+<line x1="158.5" y1="714.2" x2="47.5" y2="714.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="-59.4" y="679.9" width="324.8" height="29.8" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="103.0" y="691.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">200: columns in priority order, cards not draggable,</text>
+<text x="103.0" y="706.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#111111">“Sorted by priority — switch to Manual order to drag cards.”</text>
+<rect x="465.0" y="447.2" width="297.0" height="84.0" rx="0" fill="none" stroke="#555555" stroke-width="1.1"/>
+<polygon points="465.0,447.2 509.0,447.2 509.0,460.2 501.0,468.2 465.0,468.2" fill="#f6f6f7" stroke="#555555" stroke-width="1.2"/>
+<text x="472.0" y="461.9" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#111111">loop</text>
+<rect x="514.0" y="450.5" width="138.8" height="15.4" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="517.0" y="462.4" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#111111">[each stage of the board]</text>
+</g>
+</svg>

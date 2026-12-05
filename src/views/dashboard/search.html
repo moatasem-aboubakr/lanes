@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}Search{% endblock %}
+{% block content %}
+<div class="page">
+  <div class="page-head"><div><h1>Search</h1><p>Find tasks by title, description or code (e.g. WEB-12) across every project you belong to.</p></div></div>
+  <form class="row wrap" method="get" style="margin-bottom: 20px">
+    <div class="search-input" style="flex: 1 1 280px">{{ icon("search", "sm") }}
+      <input class="input" name="q" value="{{ f.q }}" placeholder="Search tasks…" aria-label="Search text" autofocus></div>
+    <select class="select" name="assignee" aria-label="Assignee" style="width: auto">
+      <option value="">Anyone</option>
+      <option value="me" {% if f.assignee == 'me' %}selected{% endif %}>Assigned to me</option>
+      <option value="none" {% if f.assignee == 'none' %}selected{% endif %}>Unassigned</option>
+    </select>
+    <select class="select" name="priority" aria-label="Priority" style="width: auto">
+      <option value="">Any priority</option>
+      {% for p in ["urgent", "high", "medium", "low"] %}<option value="{{ p }}" {% if f.priority == p %}selected{% endif %}>{{ p|capitalize }}</option>{% endfor %}
+    </select>
+    <select class="select" name="due" aria-label="Due date" style="width: auto">
+      <option value="">Any date</option>
+      <option value="overdue" {% if f.due == 'overdue' %}selected{% endif %}>Overdue</option>
+      <option value="soon" {% if f.due == 'soon' %}selected{% endif %}>Due soon</option>
+      <option value="week" {% if f.due == 'week' %}selected{% endif %}>Due in 7 days</option>
+      <option value="none" {% if f.due == 'none' %}selected{% endif %}>No due date</option>
+    </select>
+    <button class="btn primary" type="submit">Search</button>
+  </form>
+  {% if f.active %}
+    <div class="section-title">{{ results|length }} result{{ "" if results|length == 1 else "s" }}</div>
+    <div class="card">{% for task in results %}{{ task_row(task) }}{% else %}<div class="empty small">No tasks match these filters.</div>{% endfor %}</div>
+  {% else %}
+    <div class="card empty"><h2>Start typing</h2><p>Combine text with filters to narrow results.</p></div>
+  {% endif %}
+</div>
+{% endblock %}

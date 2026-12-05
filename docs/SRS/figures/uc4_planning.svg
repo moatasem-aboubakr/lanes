@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11" fill="none" stroke="#111111" stroke-width="1.3"/></marker>
+<marker id="filled" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,1 L11,6 L1,11 z" fill="#111111"/></marker>
+<marker id="triangle" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="14" markerHeight="14" orient="auto-start-reverse">
+  <path d="M1,1 L15,8 L1,15 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+<marker id="diamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#111111"/></marker>
+<marker id="odiamond" viewBox="0 0 20 12" refX="1" refY="6" markerWidth="16" markerHeight="10" orient="auto-start-reverse">
+  <path d="M1,6 L10,1 L19,6 L10,11 z" fill="#ffffff" stroke="#111111" stroke-width="1.2"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="172" y="6" width="718" height="548" rx="0" fill="#fcfcfc" stroke="#111111" stroke-width="1.4"/>
+<text x="531.0" y="27.1" font-family="Arial, Helvetica, sans-serif" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#111111">Lanes — Task Planning (v2.0)</text>
+<circle cx="80" cy="150" r="9.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<line x1="80.0" y1="159.0" x2="80.0" y2="183.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="62.0" y1="168.0" x2="98.0" y2="168.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="80.0" y1="183.0" x2="66.0" y2="203.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="80.0" y1="183.0" x2="94.0" y2="203.0" stroke="#111111" stroke-width="1.2"/>
+<text x="80" y="213.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#111111">Project</text>
+<text x="80" y="229.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#111111">Member</text>
+<circle cx="80" cy="410" r="9.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<line x1="80.0" y1="419.0" x2="80.0" y2="443.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="62.0" y1="428.0" x2="98.0" y2="428.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="80.0" y1="443.0" x2="66.0" y2="463.0" stroke="#111111" stroke-width="1.2"/>
+<line x1="80.0" y1="443.0" x2="94.0" y2="463.0" stroke="#111111" stroke-width="1.2"/>
+<text x="80" y="473.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#111111">Project</text>
+<text x="80" y="489.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#111111">Viewer</text>
+<line x1="80.0" y1="243.2" x2="80.0" y2="401.0" stroke="#111111" stroke-width="1.2" marker-end="url(#triangle)"/>
+<ellipse cx="345" cy="72" rx="92" ry="27" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="345" y="68.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">UC-12</text>
+<text x="345" y="84.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">Create Task</text>
+<ellipse cx="345" cy="182" rx="92" ry="27" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="345" y="178.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">UC-13</text>
+<text x="345" y="194.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">Edit Task &amp; Checklist</text>
+<ellipse cx="345" cy="310" rx="92" ry="27" fill="#fff0a6" stroke="#111111" stroke-width="1.2"/>
+<text x="345" y="306.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">UC-24</text>
+<text x="345" y="322.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">Duplicate a Task</text>
+<ellipse cx="345" cy="450" rx="92" ry="27" fill="#fff0a6" stroke="#111111" stroke-width="1.2"/>
+<text x="345" y="446.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">UC-27</text>
+<text x="345" y="462.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">Sort the Board</text>
+<ellipse cx="715" cy="127" rx="92" ry="27" fill="#fff0a6" stroke="#111111" stroke-width="1.2"/>
+<text x="715" y="123.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">UC-23</text>
+<text x="715" y="139.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">Estimate a Task</text>
+<ellipse cx="720" cy="250" rx="92" ry="27" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="720" y="246.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">UC-16</text>
+<text x="720" y="262.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">Enforce WIP Limit</text>
+<ellipse cx="790" cy="330" rx="80" ry="27" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="790" y="326.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">UC-21</text>
+<text x="790" y="342.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">Record Activity</text>
+<ellipse cx="720" cy="410" rx="92" ry="27" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="720" y="406.6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">UC-22</text>
+<text x="720" y="422.8" font-family="Arial, Helvetica, sans-serif" font-size="13.5" text-anchor="middle" font-weight="normal" fill="#111111">Send Notification</text>
+<line x1="106.0" y1="180.3" x2="295.0" y2="94.7" stroke="#111111" stroke-width="1.2"/>
+<text x="124.70112720427358" y="187.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="284.54843129310564" y="114.9" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="106.0" y1="191.1" x2="253.8" y2="185.5" stroke="#111111" stroke-width="1.2"/>
+<text x="122.36924726985073" y="205.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="238.15859924152485" y="200.6" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="106.0" y1="203.7" x2="294.3" y2="287.5" stroke="#111111" stroke-width="1.2"/>
+<text x="116.55357820351225" y="223.9" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="283.7881151424584" y="276.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="106.0" y1="451.9" x2="253.0" y2="450.7" stroke="#111111" stroke-width="1.2"/>
+<text x="122.07874043337746" y="466.3" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">1</text>
+<text x="237.11326603491372" y="465.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111">0..*</text>
+<line x1="632.9" y1="114.8" x2="427.1" y2="84.2" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="461.6608695652174" y="75.52608695652174" width="136.6782608695652" height="33.68695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="530.0" y="89.1" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«extend»</text>
+<text x="530.0" y="104.7" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">(estimate chosen)</text>
+<line x1="632.9" y1="139.2" x2="427.1" y2="169.8" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="461.6608695652174" y="130.52608695652174" width="136.6782608695652" height="33.68695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="530.0" y="144.1" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«extend»</text>
+<text x="530.0" y="159.7" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">(estimate chosen)</text>
+<line x1="425.8" y1="297.1" x2="639.2" y2="262.9" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="494.90869565217395" y="263.82608695652175" width="75.18260869565216" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="532.5" y="277.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«include»</text>
+<line x1="435.9" y1="314.1" x2="710.7" y2="326.4" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="535.7286154134607" y="304.0876563839953" width="75.18260869565216" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="573.3199197612868" y="317.7" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«include»</text>
+<line x1="413.1" y1="328.2" x2="651.9" y2="391.8" stroke="#111111" stroke-width="1.2" stroke-dasharray="6,4" marker-end="url(#open)"/>
+<rect x="494.90869565217395" y="343.82608695652175" width="75.18260869565216" height="18.08695652173913" rx="0" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="532.5" y="357.4" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#111111" font-style="italic">«include»</text>
+<polygon points="212.0,355.0 468.8,355.0 477.8,364.0 477.8,409.0 212.0,409.0" fill="#fffef6" stroke="#111111" stroke-width="1.2"/>
+<polyline points="468.8,355.0 468.8,364.0 477.8,364.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="219" y="371.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#111111">UC-16 refuses the copy when the stage</text>
+<text x="219" y="386.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#111111">is at its WIP limit; the copy goes to</text>
+<text x="219" y="401.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#111111">the end of the original task&#x27;s stage</text>
+<line x1="345.0" y1="337.0" x2="345.0" y2="355.0" stroke="#111111" stroke-width="1" stroke-dasharray="3,3"/>
+<polygon points="500.0,470.0 790.5,470.0 799.5,479.0 799.5,496.0 500.0,496.0" fill="#fffef6" stroke="#111111" stroke-width="1.2"/>
+<polyline points="790.5,470.0 790.5,479.0 799.5,479.0" fill="none" stroke="#111111" stroke-width="1.2"/>
+<text x="507" y="487.4" font-family="Arial, Helvetica, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#111111">Drag-and-drop (UC-15) only in Manual order</text>
+<line x1="437.0" y1="450.0" x2="500.0" y2="483.0" stroke="#111111" stroke-width="1" stroke-dasharray="3,3"/>
+<rect x="740" y="524" width="24" height="16" rx="0" fill="#fff0a6" stroke="#111111" stroke-width="0.8"/>
+<text x="772" y="536.5" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#111111">new in v2.0</text>
+</svg>

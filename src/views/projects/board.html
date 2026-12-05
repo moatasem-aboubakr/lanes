@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+{% from "partials/_ui.html" import icon, avatar, avatars, priority, label_pill, due_chip, project_tabs, task_row, csrf %}
+{% block title %}{{ project.name }}{% endblock %}
+{% block body_class %}board-page{% endblock %}
+{% block content %}
+{% set args = f.as_args() %}{# the filters and order, which every link and form of the board keeps (FR-18, FR-27) #}
+{% set editable = can.task_move %}
+{% set draggable = editable and f.sort.allows_reorder %}{# cards are dragged only in manual order (FR-27) #}
+{{ project_tabs(project, "board") }}
+
+{# A choice made with the mouse, by touch or by ticking a box applies at once (app.js); the keyboard and
+   browsers without JavaScript use Apply. The action names the board: a refused task form shows this page too.
+   Clear resets the filters and the order. #}
+<form class="filterbar" method="get" action="{{ url_for('projects.board', project_id=project.id) }}" role="search" aria-label="Filter tasks">
+  <div class="search-input">{{ icon("search", "sm") }}<input class="input sm" name="q" value="{{ f.q }}" placeholder="Filter by text or code" aria-label="Filter text"></div>
+  <select class="select sm" name="assignee" aria-label="Assignee" data-autosubmit>
+    <option value="">Anyone</option>
+    <option value="me" {% if f.assignee == 'me' %}selected{% endif %}>Me</option>
+    <option value="none" {% if f.assignee == 'none' %}selected{% endif %}>Unassigned</option>
+    {% for m in project.members %}<option value="{{ m.id }}" {% if f.assignee == m.id|string %}selected{% endif %}>{{ m.name }}</option>{% endfor %}
+  </select>
+  <select class="select sm" name="label" aria-label="Label" data-autosubmit>
+    <option value="">Any label</option>
+    {% for l in project.labels %}<option value="{{ l.id }}" {% if f.label == l.id|string %}selected{% endif %}>{{ l.name }}</option>{% endfor %}
+  </select>
+  <select class="select sm" name="priority" aria-label="Priority" data-autosubmit>
+    <option value="">Any priority</option>
+    {% for p in ["urgent", "high", "medium", "low"] %}<option value="{{ p }}" {% if f.priority == p %}selected{% endif %}>{{ p|capitalize }}</option>{% endfor %}
+  </select>
+  <select class="select sm" name="due" aria-label="Due date" data-autosubmit>
+    <option value="">Any date</option>
+    <option value="overdue" {% if f.due == 'overdue' %}selected{% endif %}>Overdue</option>
+    <option value="soon" {% if f.due == 'soon' %}selected{% endif %}>Due soon</option>
+    <option value="week" {% if f.due == 'week' %}selected{% endif %}>Due in 7 days</option>
+    <option value="none" {% if f.due == 'none' %}selected{% endif %}>No due date</option>
+  </select>
+  <label class="check small muted"><input type="checkbox" name="archived" value="1" {% if f.show_archived %}checked{% endif %} data-autosubmit> Archived</label>
+  <span class="sort-control"><label class="small muted" for="board-sort">Sort</label>
+    <select class="select sm" id="board-sort" name="sort" data-autosubmit>
+      {% for order in sort_orders %}<option value="{{ order.key }}" {% if order.key == f.sort.key %}selected{% endif %}>{{ order.label }}</option>{% endfor %}
+    </select></span>
+  <button class="btn sm" type="submit">Apply</button>
+  {% if args %}<a class="btn ghost sm" href="{{ url_for('projects.board', project_id=project.id) }}">{{ icon("x", "sm") }} Clear</a>{% endif %}
+  <span class="spacer"></span>
+  <span class="tag {% if not editable %}warn{% endif %}" title="Your role in this project">{{ role|capitalize }}{% if not editable %} · read-only{% endif %}</span>
+</form>
+{# In another order than manual the cards cannot be dragged; those who could drag them learn how to again. #}
+{% if editable and not draggable %}
+<p class="board-hint" role="note">Sorted by {{ f.sort.label|lower }} — switch to Manual order to drag cards.</p>
+{% endif %}
+
+{# The lanes scroll sideways: the keyboard reaches them too, also when no card or control is there to focus. #}
+<div class="board-wrap" data-board-scroll tabindex="0" role="region" aria-label="Board columns">
+  <div class="board" data-board data-editable="{{ 1 if draggable else 0 }}">
+    {# For board.js: a column's data-active-count is what its WIP limit counts (every active task of the stage,
+       whatever the filters show) and data-task-count all of its tasks; a card's data-position is its place in
+       the stage's full order, archived and filtered-out tasks included, which is what the move API takes. A
+       column at its limit (at-limit) shows the WIP note instead of the quick add. The header's data-points
+       totals the estimates of the stage's active tasks, also those the filters hide, and shows only above
+       zero (FR-23). #}
+    {% for stage in stages %}
+    {% set items = grouped.get(stage.id, []) %}
+    {% set count = stage.active_tasks|length %}
+    <section class="column{% if stage.is_at_limit %} at-limit{% endif %}" data-stage-id="{{ stage.id }}" data-wip="{{ stage.wip_limit or '' }}"
+             data-active-count="{{ count }}" data-task-count="{{ stage.tasks|length }}" aria-label="{{ stage.name }}">
+      <header class="column-head">
+        <div class="row">
+          {% if stage.is_done %}<span class="stage-done" title="Tasks here count as done">{{ icon("check", "sm") }}</span>{% endif %}
+          <h2>{{ stage.name }}</h2>
+          <span class="spacer"></span>
+          <span class="column-points" data-points="{{ stage.points }}" title="Story points of the active tasks" {% if not stage.points %}hidden{% endif %}>{{ stage.points|points }}</span>
+          <span class="column-count {% if stage.is_over_limit %}over{% elif stage.is_at_limit %}full{% endif %}" data-count
+                title="{% if stage.wip_limit %}WIP limit {{ stage.wip_limit }}{% else %}No WIP limit{% endif %}">{{ count }}{% if stage.wip_limit %}/{{ stage.wip_limit }}{% endif %}</span>
+        </div>
+        {% if stage.wip_limit %}
+          {% if stage.wip_limit <= 12 %}
+          <div class="wip {% if stage.is_over_limit %}over{% elif stage.is_at_limit %}full{% endif %}" data-wip-meter
+               role="img" aria-label="{{ count }} of {{ stage.wip_limit }} work-in-progress slots used">
+            {% for i in range(stage.wip_limit) %}<b class="{% if i < count %}on{% endif %}"></b>{% endfor %}</div>
+          {% else %}
+          <div class="wip-bar {% if stage.is_over_limit %}over{% elif stage.is_at_limit %}full{% endif %}" data-wip-meter
+               role="img" aria-label="{{ count }} of {{ stage.wip_limit }} work-in-progress slots used">
+            <i style="width: {{ [count * 100 / stage.wip_limit, 100]|min }}%"></i></div>
+          {% endif %}
+        {% endif %}
+      </header>
+      <div class="column-body" data-dropzone>
+        {% for t in items %}
+        {% set done, total = t.subtask_progress %}
+        <a class="task-card {% if t.is_done %}done{% endif %} {% if t.is_archived %}archived{% endif %}" id="task-{{ t.id }}"
+           href="{{ url_for('projects.board', project_id=project.id, task=t.id, **args) }}"
+           data-task-id="{{ t.id }}" data-position="{{ t.position }}" {% if draggable and not t.is_archived %}draggable="true"{% endif %}>
+          <div class="task-top"><span class="task-code">{{ t.code }}</span>{{ priority(t.priority) }}</div>
+          <div class="task-title">{{ t.title }}</div>
+          {% if t.labels %}<div class="task-labels">{% for l in t.labels %}{{ label_pill(l) }}{% endfor %}</div>{% endif %}
+          <div class="task-meta">
+            {{ due_chip(t) }}
+            {% if total %}<span class="meta {% if done == total %}complete{% endif %}" title="Checklist">{{ icon("list", "xs") }}{{ done }}/{{ total }}</span>{% endif %}
+            {% if t.comments %}<span class="meta" title="Comments">{{ icon("message", "xs") }}{{ t.comments|length }}</span>{% endif %}
+            {% if t.estimate %}<span class="meta points" title="Estimate">{{ t.estimate|points }}</span>{% endif %}
+            {{ avatars(t.assignees) }}
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+      {% if can.task_create %}
+      <div class="column-foot">
+        <details class="quick-add">
+          <summary>{{ icon("plus", "sm") }} Add task</summary>
+          <form method="post" action="{{ url_for('tasks.create', project_id=project.id, **args) }}">
+            {{ csrf() }}<input type="hidden" name="stage_id" value="{{ stage.id }}">
+            <input class="input sm" name="title" placeholder="Task title" maxlength="140" required aria-label="New task title">
+            <div class="row">
+              <select class="select sm" name="priority" aria-label="Priority">{% for p in priorities %}<option value="{{ p }}" {% if p == 'medium' %}selected{% endif %}>{{ p|capitalize }}</option>{% endfor %}</select>
+              <button class="btn primary sm" type="submit">Add</button>
+            </div>
+            <a class="link small" href="{{ url_for('tasks.new', project_id=project.id, stage_id=stage.id, **args) }}">Add with assignees, labels and more…</a>
+          </form>
+        </details>
+        <p class="wip-note small faint">WIP limit reached: finish or move a task to add one here.</p>
+      </div>
+      {% endif %}
+    </section>
+    {% endfor %}
+    {% if can.stage_manage %}
+    <a class="add-stage" href="{{ url_for('projects.settings', project_id=project.id) }}#stages">{{ icon("plus", "sm") }} Add stage</a>
+    {% endif %}
+  </div>
+</div>
+
+{% if open_task %}{% include "projects/_task_panel.html" %}{% endif %}
+{% endblock %}
+{% block scripts %}<script src="{{ asset('js/board.js') }}" defer></script>{% endblock %}
