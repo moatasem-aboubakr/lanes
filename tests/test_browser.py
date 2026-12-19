@@ -151,7 +151,10 @@ def test_arrow_keys_browse_roles_and_filters_without_submitting_them(chromium, s
     page.keyboard.press("ArrowDown")
     page.keyboard.press("ArrowDown")
     page.wait_for_timeout(300)
-    assert loads == [] and due.input_value() == "soon"
+    assert loads == []  # an arrow key never submits the filter
+    if due.input_value() != "soon":  # macOS Chromium opens the list on an arrow key instead of changing the value
+        page.keyboard.press("Escape")
+        due.evaluate("select => { select.value = 'soon'; }")
     with page.expect_navigation():
         page.keyboard.press("Enter")
     assert "due=soon" in page.url
@@ -695,3 +698,25 @@ def test_a_refused_task_save_keeps_what_was_typed_and_asks_before_it_is_lost(chr
     page.keyboard.press("Escape")
     page.wait_for_timeout(300)
     assert questions == [DISCARD] and description.input_value().startswith("A long description")
+
+def test_the_sort_control_is_browsed_with_arrows_and_applied_with_enter(chromium, site):
+    """The bonus Sort control follows the same keyboard rule as the filters: an arrow key never reloads the page
+    (Windows Chromium changes the value, macOS Chromium opens the list), and Enter applies the choice."""
+    project_id = site.run(lambda: _team()["project"].id)
+    page = site.open(chromium, "member@lanes.test")
+    loads = _documents(page)
+    page.goto(f"{site.base}/projects/{project_id}")
+    sort = page.locator(".filterbar select[name=sort]")
+    sort.focus()
+    first = sort.input_value()
+    loads.clear()
+    page.keyboard.press("ArrowDown")
+    page.wait_for_timeout(300)
+    assert loads == []
+    if sort.input_value() == first:  # macOS: the arrow opened the list, so close it and choose another option
+        page.keyboard.press("Escape")
+        sort.evaluate("select => { select.selectedIndex = select.selectedIndex === 0 ? 1 : 0; }")
+    assert sort.input_value() != first
+    with page.expect_navigation():
+        page.keyboard.press("Enter")
+    assert "sort=" in page.url
