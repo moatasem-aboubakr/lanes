@@ -43,6 +43,19 @@ def test_apps_do_not_share_the_event_bus_or_the_password_hasher():
     assert second.extensions["password_hasher"].method == "pbkdf2:sha256:2000"   # overrides are applied last
 
 
+def test_testing_apps_register_the_same_email_in_separate_databases(monkeypatch):
+    """Two default testing apps can serve the same routes without sharing their data."""
+    monkeypatch.delenv("TEST_DATABASE_URL", raising=False)
+    first = create_app("testing").test_client()
+    second = create_app("testing").test_client()
+    registration = {"email": "factory@lanes.test", "password": PASSWORD, "confirm": PASSWORD}
+
+    assert first.post("/register", data={**registration, "name": "First User"}).status_code == 302
+    assert second.post("/register", data={**registration, "name": "Second User"}).status_code == 302
+    assert b"Hello, First" in first.get("/home").data
+    assert b"Hello, Second" in second.get("/home").data
+
+
 def test_signed_in_user_is_loaded_from_the_session_by_the_factory_loader(app, client, owner):
     login(client, owner.email)
     # A fresh app context has an empty ``g``, so Flask-Login must rebuild current_user from the
