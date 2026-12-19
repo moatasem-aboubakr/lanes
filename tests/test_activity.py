@@ -415,3 +415,21 @@ def test_admin_functions(make_user):
     with pytest.raises(PermissionDenied):
         admin_service.set_active(admin, admin.id, False)        # cannot lock yourself out
     assert admin_service.system_stats(admin)["users"] == 2
+
+
+def test_admin_reactivate_account_http_updates_stored_state(client, make_user):
+    admin, user = make_user(), make_user()
+    admin_service.set_active(admin, user.id, False)
+    assert not user.is_active_account
+
+    login(client, admin.email)
+    response = client.post(
+        f"/admin/users/{user.id}/active",
+        data={"active": "1"},
+        follow_redirects=True,
+    )
+    assert response.status_code == 200
+
+    db.session.expire_all()
+    refreshed = db.session.get(type(user), user.id)
+    assert refreshed is not None and refreshed.is_active_account is True
